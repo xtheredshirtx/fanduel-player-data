@@ -1,7 +1,7 @@
 # FanDuel Player Data - As of 12/4/2026
 
 ## What this is
-A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 288,878 player-games so
+A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 288,953 player-games so
 far - with the **FanDuel fantasy points** each player scored in each game, plus season summaries (points per game, last 5 and last 2
 games, best and worst game, and every stat FanDuel scores).
 
@@ -26,11 +26,11 @@ in this repository's commit history.
 | Sport | Players | Player-games | Workbook |
 |---|---|---|---|
 | [NBA](NBA/) | 750 | 63,623 | [NBA_player_data_as_of_2026-12-04.xlsx](NBA/NBA_player_data_as_of_2026-12-04.xlsx) |
-| [NHL](NHL/) | 914 | 66,690 | [NHL_player_data_as_of_2026-12-04.xlsx](NHL/NHL_player_data_as_of_2026-12-04.xlsx) |
+| [NHL](NHL/) | 915 | 66,694 | [NHL_player_data_as_of_2026-12-04.xlsx](NHL/NHL_player_data_as_of_2026-12-04.xlsx) |
 | [NFL](NFL/) | 713 | 9,624 | [NFL_player_data_as_of_2026-12-04.xlsx](NFL/NFL_player_data_as_of_2026-12-04.xlsx) |
 | [MLB](MLB/) | 1,589 | 121,517 | [MLB_player_data_as_of_2026-12-04.xlsx](MLB/MLB_player_data_as_of_2026-12-04.xlsx) |
 | [WNBA](WNBA/) | 220 | 11,410 | [WNBA_player_data_as_of_2026-12-04.xlsx](WNBA/WNBA_player_data_as_of_2026-12-04.xlsx) |
-| [PGA](PGA/) | 234 | 11,209 | [PGA_player_data_as_of_2026-12-04.xlsx](PGA/PGA_player_data_as_of_2026-12-04.xlsx) |
+| [PGA](PGA/) | 234 | 11,280 | [PGA_player_data_as_of_2026-12-04.xlsx](PGA/PGA_player_data_as_of_2026-12-04.xlsx) |
 | [NASCAR](NASCAR/) | 44 | 4,805 | [NASCAR_player_data_as_of_2026-12-04.xlsx](NASCAR/NASCAR_player_data_as_of_2026-12-04.xlsx) |
 
 ## Coverage
@@ -39,8 +39,8 @@ in this repository's commit history.
 | NBA | 2026-27 | 2026-10-20 | 2026-12-03 | 7,159 | 491 |
 | NBA | 2025-26 | 2025-10-21 | 2026-06-13 | 28,465 | 582 |
 | NBA | 2024-25 | 2024-10-22 | 2025-06-22 | 27,999 | 569 |
-| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-03 | 16,254 | 770 |
-| NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,546 | 767 |
+| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-03 | 16,255 | 771 |
+| NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,549 | 768 |
 | NHL Skaters | 2024-25 | 2024-10-15 | 2025-06-18 | 168 | 12 |
 | NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-03 | 967 | 80 |
 | NHL Goalies | 2025-26 | 2025-10-07 | 2026-06-15 | 2,745 | 80 |
@@ -57,7 +57,7 @@ in this repository's commit history.
 | MLB Pitchers | 2025 | 2025-03-18 | 2025-09-28 | 14,509 | 560 |
 | WNBA | 2026 | 2026-04-25 | 2026-10-31 | 6,001 | 214 |
 | WNBA | 2025 | 2025-05-02 | 2025-10-10 | 5,409 | 148 |
-| PGA | 2026 | 2026-01-15 | 2026-11-19 | 8,782 | 234 |
+| PGA | 2026 | 2026-01-15 | 2026-11-19 | 8,853 | 234 |
 | PGA | 2025 | 2025-01-02 | 2025-12-11 | 2,427 | 129 |
 | NASCAR | 2026 | 2026-02-04 | 2026-11-08 | 1,410 | 44 |
 | NASCAR | 2025 | 2025-02-02 | 2025-11-02 | 1,319 | 42 |
