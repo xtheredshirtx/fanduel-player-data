@@ -1,40 +1,40 @@
-# NFL player data - As of 12/3/2026
+# NFL player data - As of 12/4/2026
 
 Every NFL player game we have, with FanDuel fantasy points, plus season summaries.
 
-**Download:** [`NFL_player_data_as_of_2026-12-03.xlsx`](NFL_player_data_as_of_2026-12-03.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
+**Download:** [`NFL_player_data_as_of_2026-12-04.xlsx`](NFL_player_data_as_of_2026-12-04.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
 first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searchable table.
 
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Offense Summary | NFL Offense: one row per player per season (season totals) | 1,062 |
-| Offense Game Log | NFL Offense: one row per player per game | 7,968 |
+| Offense Summary | NFL Offense: one row per player per season (season totals) | 1,063 |
+| Offense Game Log | NFL Offense: one row per player per game | 7,986 |
 | Defense-ST Summary | NFL Defense-ST: one row per player per season (season totals) | 64 |
-| Defense-ST Game Log | NFL Defense-ST: one row per player per game | 902 |
-| Kickers Summary | NFL Kickers: one row per player per season (season totals) | 61 |
-| Kickers Game Log | NFL Kickers: one row per player per game | 732 |
+| Defense-ST Game Log | NFL Defense-ST: one row per player per game | 904 |
+| Kickers Summary | NFL Kickers: one row per player per season (season totals) | 62 |
+| Kickers Game Log | NFL Kickers: one row per player per game | 734 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NFL Offense | 2026 | 2026-09-10 | 2026-12-01 | 3,208 | 533 |
+| NFL Offense | 2026 | 2026-09-10 | 2026-12-04 | 3,226 | 534 |
 | NFL Offense | 2025 | 2025-09-05 | 2026-01-05 | 4,760 | 529 |
-| NFL Defense-ST | 2026 | 2026-09-10 | 2026-12-01 | 358 | 32 |
+| NFL Defense-ST | 2026 | 2026-09-10 | 2026-12-04 | 360 | 32 |
 | NFL Defense-ST | 2025 | 2025-09-05 | 2026-01-05 | 544 | 32 |
-| NFL Kickers | 2026 | 2026-09-10 | 2026-12-01 | 307 | 32 |
+| NFL Kickers | 2026 | 2026-09-10 | 2026-12-04 | 309 | 33 |
 | NFL Kickers | 2025 | 2025-09-05 | 2026-01-05 | 425 | 29 |
 
 ## CSV files
-- [`NFL_defense_st_game_log_2025_as_of_2026-12-03.csv`](csv/NFL_defense_st_game_log_2025_as_of_2026-12-03.csv)
-- [`NFL_defense_st_game_log_2026_as_of_2026-12-03.csv`](csv/NFL_defense_st_game_log_2026_as_of_2026-12-03.csv)
-- [`NFL_defense_st_summary_as_of_2026-12-03.csv`](csv/NFL_defense_st_summary_as_of_2026-12-03.csv)
-- [`NFL_kickers_game_log_2025_as_of_2026-12-03.csv`](csv/NFL_kickers_game_log_2025_as_of_2026-12-03.csv)
-- [`NFL_kickers_game_log_2026_as_of_2026-12-03.csv`](csv/NFL_kickers_game_log_2026_as_of_2026-12-03.csv)
-- [`NFL_kickers_summary_as_of_2026-12-03.csv`](csv/NFL_kickers_summary_as_of_2026-12-03.csv)
-- [`NFL_offense_game_log_2025_as_of_2026-12-03.csv`](csv/NFL_offense_game_log_2025_as_of_2026-12-03.csv)
-- [`NFL_offense_game_log_2026_as_of_2026-12-03.csv`](csv/NFL_offense_game_log_2026_as_of_2026-12-03.csv)
-- [`NFL_offense_summary_as_of_2026-12-03.csv`](csv/NFL_offense_summary_as_of_2026-12-03.csv)
+- [`NFL_defense_st_game_log_2025_as_of_2026-12-04.csv`](csv/NFL_defense_st_game_log_2025_as_of_2026-12-04.csv)
+- [`NFL_defense_st_game_log_2026_as_of_2026-12-04.csv`](csv/NFL_defense_st_game_log_2026_as_of_2026-12-04.csv)
+- [`NFL_defense_st_summary_as_of_2026-12-04.csv`](csv/NFL_defense_st_summary_as_of_2026-12-04.csv)
+- [`NFL_kickers_game_log_2025_as_of_2026-12-04.csv`](csv/NFL_kickers_game_log_2025_as_of_2026-12-04.csv)
+- [`NFL_kickers_game_log_2026_as_of_2026-12-04.csv`](csv/NFL_kickers_game_log_2026_as_of_2026-12-04.csv)
+- [`NFL_kickers_summary_as_of_2026-12-04.csv`](csv/NFL_kickers_summary_as_of_2026-12-04.csv)
+- [`NFL_offense_game_log_2025_as_of_2026-12-04.csv`](csv/NFL_offense_game_log_2025_as_of_2026-12-04.csv)
+- [`NFL_offense_game_log_2026_as_of_2026-12-04.csv`](csv/NFL_offense_game_log_2026_as_of_2026-12-04.csv)
+- [`NFL_offense_summary_as_of_2026-12-04.csv`](csv/NFL_offense_summary_as_of_2026-12-04.csv)
 
 ## FanDuel scoring used
 | Group | Stat | FD points | Note |
