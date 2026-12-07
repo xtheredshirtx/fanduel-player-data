@@ -8,13 +8,13 @@ first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searc
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Summary | PGA: one row per player per season (per-event averages) | 363 |
-| Game Log | PGA: one row per player per event | 11,280 |
+| Summary | PGA: one row per player per season (per-event averages) | 364 |
+| Game Log | PGA: one row per player per event | 11,300 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| PGA | 2026 | 2026-01-15 | 2026-11-19 | 8,853 | 234 |
+| PGA | 2026 | 2026-01-15 | 2026-12-03 | 8,873 | 235 |
 | PGA | 2025 | 2025-01-02 | 2025-12-11 | 2,427 | 129 |
 
 ## CSV files

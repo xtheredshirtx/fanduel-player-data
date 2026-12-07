@@ -8,21 +8,21 @@ first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searc
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Offense Summary | NFL Offense: one row per player per season (season totals) | 1,063 |
-| Offense Game Log | NFL Offense: one row per player per game | 7,986 |
+| Offense Summary | NFL Offense: one row per player per season (season totals) | 1,073 |
+| Offense Game Log | NFL Offense: one row per player per game | 8,204 |
 | Defense-ST Summary | NFL Defense-ST: one row per player per season (season totals) | 64 |
-| Defense-ST Game Log | NFL Defense-ST: one row per player per game | 904 |
+| Defense-ST Game Log | NFL Defense-ST: one row per player per game | 928 |
 | Kickers Summary | NFL Kickers: one row per player per season (season totals) | 62 |
-| Kickers Game Log | NFL Kickers: one row per player per game | 734 |
+| Kickers Game Log | NFL Kickers: one row per player per game | 756 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NFL Offense | 2026 | 2026-09-10 | 2026-12-04 | 3,226 | 534 |
+| NFL Offense | 2026 | 2026-09-10 | 2026-12-07 | 3,444 | 544 |
 | NFL Offense | 2025 | 2025-09-05 | 2026-01-05 | 4,760 | 529 |
-| NFL Defense-ST | 2026 | 2026-09-10 | 2026-12-04 | 360 | 32 |
+| NFL Defense-ST | 2026 | 2026-09-10 | 2026-12-07 | 384 | 32 |
 | NFL Defense-ST | 2025 | 2025-09-05 | 2026-01-05 | 544 | 32 |
-| NFL Kickers | 2026 | 2026-09-10 | 2026-12-04 | 309 | 33 |
+| NFL Kickers | 2026 | 2026-09-10 | 2026-12-07 | 331 | 33 |
 | NFL Kickers | 2025 | 2025-09-05 | 2026-01-05 | 425 | 29 |
 
 ## CSV files
