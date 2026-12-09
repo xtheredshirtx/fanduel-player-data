@@ -1,7 +1,7 @@
-# FanDuel Player Data - As of 12/8/2026
+# FanDuel Player Data - As of 12/9/2026
 
 ## What this is
-A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 290,558 player-games so
+A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 291,030 player-games so
 far - with the **FanDuel fantasy points** each player scored in each game, plus season summaries (points per game, last 5 and last 2
 games, best and worst game, and every stat FanDuel scores).
 
@@ -14,7 +14,7 @@ its newest games within a day. The date in every file name and title ("As of ...
 in this repository's commit history.
 
 ## How to use it
-* **Everything in one file:** [`ALL_SPORTS_player_data_as_of_2026-12-08.xlsx`](ALL_SPORTS_player_data_as_of_2026-12-08.xlsx) - open the **Cover**
+* **Everything in one file:** [`ALL_SPORTS_player_data_as_of_2026-12-09.xlsx`](ALL_SPORTS_player_data_as_of_2026-12-09.xlsx) - open the **Cover**
   tab first: it lists every tab, explains every column, shows the FanDuel scoring table for each sport, and says how to filter.
 * **One sport only:** open its folder below. Each has its own workbook (same Cover page) and CSV files, which GitHub shows as a searchable
   table right in the browser.
@@ -25,24 +25,24 @@ in this repository's commit history.
 
 | Sport | Players | Player-games | Workbook |
 |---|---|---|---|
-| [NBA](NBA/) | 752 | 63,957 | [NBA_player_data_as_of_2026-12-08.xlsx](NBA/NBA_player_data_as_of_2026-12-08.xlsx) |
-| [NHL](NHL/) | 917 | 67,659 | [NHL_player_data_as_of_2026-12-08.xlsx](NHL/NHL_player_data_as_of_2026-12-08.xlsx) |
-| [NFL](NFL/) | 715 | 9,910 | [NFL_player_data_as_of_2026-12-08.xlsx](NFL/NFL_player_data_as_of_2026-12-08.xlsx) |
-| [MLB](MLB/) | 1,589 | 121,517 | [MLB_player_data_as_of_2026-12-08.xlsx](MLB/MLB_player_data_as_of_2026-12-08.xlsx) |
-| [WNBA](WNBA/) | 220 | 11,410 | [WNBA_player_data_as_of_2026-12-08.xlsx](WNBA/WNBA_player_data_as_of_2026-12-08.xlsx) |
-| [PGA](PGA/) | 235 | 11,300 | [PGA_player_data_as_of_2026-12-08.xlsx](PGA/PGA_player_data_as_of_2026-12-08.xlsx) |
-| [NASCAR](NASCAR/) | 44 | 4,805 | [NASCAR_player_data_as_of_2026-12-08.xlsx](NASCAR/NASCAR_player_data_as_of_2026-12-08.xlsx) |
+| [NBA](NBA/) | 752 | 63,999 | [NBA_player_data_as_of_2026-12-09.xlsx](NBA/NBA_player_data_as_of_2026-12-09.xlsx) |
+| [NHL](NHL/) | 917 | 68,032 | [NHL_player_data_as_of_2026-12-09.xlsx](NHL/NHL_player_data_as_of_2026-12-09.xlsx) |
+| [NFL](NFL/) | 715 | 9,910 | [NFL_player_data_as_of_2026-12-09.xlsx](NFL/NFL_player_data_as_of_2026-12-09.xlsx) |
+| [MLB](MLB/) | 1,589 | 121,517 | [MLB_player_data_as_of_2026-12-09.xlsx](MLB/MLB_player_data_as_of_2026-12-09.xlsx) |
+| [WNBA](WNBA/) | 220 | 11,410 | [WNBA_player_data_as_of_2026-12-09.xlsx](WNBA/WNBA_player_data_as_of_2026-12-09.xlsx) |
+| [PGA](PGA/) | 235 | 11,357 | [PGA_player_data_as_of_2026-12-09.xlsx](PGA/PGA_player_data_as_of_2026-12-09.xlsx) |
+| [NASCAR](NASCAR/) | 44 | 4,805 | [NASCAR_player_data_as_of_2026-12-09.xlsx](NASCAR/NASCAR_player_data_as_of_2026-12-09.xlsx) |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NBA | 2026-27 | 2026-10-20 | 2026-12-07 | 7,493 | 493 |
+| NBA | 2026-27 | 2026-10-20 | 2026-12-08 | 7,535 | 493 |
 | NBA | 2025-26 | 2025-10-21 | 2026-06-13 | 28,465 | 582 |
 | NBA | 2024-25 | 2024-10-22 | 2025-06-22 | 27,999 | 569 |
-| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-07 | 17,167 | 774 |
+| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-08 | 17,518 | 775 |
 | NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,549 | 768 |
 | NHL Skaters | 2024-25 | 2024-10-15 | 2025-06-18 | 168 | 12 |
-| NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-07 | 1,020 | 80 |
+| NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-08 | 1,042 | 80 |
 | NHL Goalies | 2025-26 | 2025-10-07 | 2026-06-15 | 2,745 | 80 |
 | NHL Goalies | 2024-25 | 2024-10-05 | 2025-01-20 | 10 | 2 |
 | NFL Offense | 2026 | 2026-09-10 | 2026-12-08 | 3,462 | 545 |
@@ -57,7 +57,7 @@ in this repository's commit history.
 | MLB Pitchers | 2025 | 2025-03-18 | 2025-09-28 | 14,509 | 560 |
 | WNBA | 2026 | 2026-04-25 | 2026-10-31 | 6,001 | 214 |
 | WNBA | 2025 | 2025-05-02 | 2025-10-10 | 5,409 | 148 |
-| PGA | 2026 | 2026-01-15 | 2026-12-03 | 8,873 | 235 |
+| PGA | 2026 | 2026-01-15 | 2026-12-03 | 8,930 | 235 |
 | PGA | 2025 | 2025-01-02 | 2025-12-11 | 2,427 | 129 |
 | NASCAR | 2026 | 2026-02-04 | 2026-11-08 | 1,410 | 44 |
 | NASCAR | 2025 | 2025-02-02 | 2025-11-02 | 1,319 | 42 |
