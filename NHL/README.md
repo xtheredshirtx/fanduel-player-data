@@ -8,16 +8,16 @@ first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searc
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Skaters Summary | NHL Skaters: one row per player per season (season totals) | 1,559 |
-| Skaters Game Log | NHL Skaters: one row per player per game | 64,348 |
+| Skaters Summary | NHL Skaters: one row per player per season (season totals) | 1,564 |
+| Skaters Game Log | NHL Skaters: one row per player per game | 64,436 |
 | Goalies Summary | NHL Goalies: one row per player per season (season totals) | 162 |
 | Goalies Game Log | NHL Goalies: one row per player per game | 3,804 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-09 | 17,623 | 777 |
-| NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,557 | 770 |
+| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-09 | 17,626 | 779 |
+| NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,642 | 773 |
 | NHL Skaters | 2024-25 | 2024-10-15 | 2025-06-18 | 168 | 12 |
 | NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-09 | 1,049 | 80 |
 | NHL Goalies | 2025-26 | 2025-10-07 | 2026-06-15 | 2,745 | 80 |
