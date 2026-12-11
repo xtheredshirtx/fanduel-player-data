@@ -1,37 +1,37 @@
-# NHL player data - As of 12/10/2026
+# NHL player data - As of 12/11/2026
 
 Every NHL player game we have, with FanDuel fantasy points, plus season summaries.
 
-**Download:** [`NHL_player_data_as_of_2026-12-10.xlsx`](NHL_player_data_as_of_2026-12-10.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
+**Download:** [`NHL_player_data_as_of_2026-12-11.xlsx`](NHL_player_data_as_of_2026-12-11.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
 first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searchable table.
 
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Skaters Summary | NHL Skaters: one row per player per season (season totals) | 1,564 |
-| Skaters Game Log | NHL Skaters: one row per player per game | 64,436 |
+| Skaters Summary | NHL Skaters: one row per player per season (season totals) | 1,569 |
+| Skaters Game Log | NHL Skaters: one row per player per game | 64,820 |
 | Goalies Summary | NHL Goalies: one row per player per season (season totals) | 162 |
-| Goalies Game Log | NHL Goalies: one row per player per game | 3,804 |
+| Goalies Game Log | NHL Goalies: one row per player per game | 3,829 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-09 | 17,626 | 779 |
+| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-10 | 18,010 | 784 |
 | NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,642 | 773 |
 | NHL Skaters | 2024-25 | 2024-10-15 | 2025-06-18 | 168 | 12 |
-| NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-09 | 1,049 | 80 |
+| NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-10 | 1,074 | 80 |
 | NHL Goalies | 2025-26 | 2025-10-07 | 2026-06-15 | 2,745 | 80 |
 | NHL Goalies | 2024-25 | 2024-10-05 | 2025-01-20 | 10 | 2 |
 
 ## CSV files
-- [`NHL_goalies_game_log_2024-25_as_of_2026-12-10.csv`](csv/NHL_goalies_game_log_2024-25_as_of_2026-12-10.csv)
-- [`NHL_goalies_game_log_2025-26_as_of_2026-12-10.csv`](csv/NHL_goalies_game_log_2025-26_as_of_2026-12-10.csv)
-- [`NHL_goalies_game_log_2026-27_as_of_2026-12-10.csv`](csv/NHL_goalies_game_log_2026-27_as_of_2026-12-10.csv)
-- [`NHL_goalies_summary_as_of_2026-12-10.csv`](csv/NHL_goalies_summary_as_of_2026-12-10.csv)
-- [`NHL_skaters_game_log_2024-25_as_of_2026-12-10.csv`](csv/NHL_skaters_game_log_2024-25_as_of_2026-12-10.csv)
-- [`NHL_skaters_game_log_2025-26_as_of_2026-12-10.csv`](csv/NHL_skaters_game_log_2025-26_as_of_2026-12-10.csv)
-- [`NHL_skaters_game_log_2026-27_as_of_2026-12-10.csv`](csv/NHL_skaters_game_log_2026-27_as_of_2026-12-10.csv)
-- [`NHL_skaters_summary_as_of_2026-12-10.csv`](csv/NHL_skaters_summary_as_of_2026-12-10.csv)
+- [`NHL_goalies_game_log_2024-25_as_of_2026-12-11.csv`](csv/NHL_goalies_game_log_2024-25_as_of_2026-12-11.csv)
+- [`NHL_goalies_game_log_2025-26_as_of_2026-12-11.csv`](csv/NHL_goalies_game_log_2025-26_as_of_2026-12-11.csv)
+- [`NHL_goalies_game_log_2026-27_as_of_2026-12-11.csv`](csv/NHL_goalies_game_log_2026-27_as_of_2026-12-11.csv)
+- [`NHL_goalies_summary_as_of_2026-12-11.csv`](csv/NHL_goalies_summary_as_of_2026-12-11.csv)
+- [`NHL_skaters_game_log_2024-25_as_of_2026-12-11.csv`](csv/NHL_skaters_game_log_2024-25_as_of_2026-12-11.csv)
+- [`NHL_skaters_game_log_2025-26_as_of_2026-12-11.csv`](csv/NHL_skaters_game_log_2025-26_as_of_2026-12-11.csv)
+- [`NHL_skaters_game_log_2026-27_as_of_2026-12-11.csv`](csv/NHL_skaters_game_log_2026-27_as_of_2026-12-11.csv)
+- [`NHL_skaters_summary_as_of_2026-12-11.csv`](csv/NHL_skaters_summary_as_of_2026-12-11.csv)
 
 ## FanDuel scoring used
 | Group | Stat | FD points | Note |
