@@ -1281,6 +1281,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Goals Against,Shutouts,Saves,Wins,FD Pts,Game
 2026-01-17,Brandon Bussi,4740,CAR,FLA,G,2025-26,1,0,15,1,20,35
 2026-01-17,Arturs Silovs,5817,PIT,CBJ,G,2025-26,3,0,23,0,6.4,40
 2026-01-17,Anton Forsberg,5812,LA,ANH,G,2025-26,2,0,31,0,16.8,34
+2026-01-17,Aleksei Kolosov,6970,PHI,NYR,G,2025-26,3,0,0,0,-12,1
 2026-01-16,Yaroslav Askarov,5312,SJ,DET,G,2025-26,3,0,21,0,4.8,42
 2026-01-16,Spencer Knight,4766,,CGY,G,2025-26,2,0,20,0,8,49
 2026-01-16,Mackenzie Blackwood,5810,COL,NSH,G,2025-26,5,0,23,0,-1.6,47
@@ -1309,6 +1310,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Goals Against,Shutouts,Saves,Wins,FD Pts,Game
 2026-01-15,Connor Hellebuyck,6643,WPG,MIN,G,2025-26,2,0,32,1,29.6,46
 2026-01-15,Colten Ellis,5292,BUF,MON,G,2025-26,3,0,20,1,16,17
 2026-01-15,Alex Nedeljkovic,5314,SJ,WSH,G,2025-26,2,0,21,1,20.8,33
+2026-01-15,Aleksei Kolosov,6970,PHI,PIT,G,2025-26,3,0,13,0,-1.6,2
 2026-01-15,Akira Schmid,4760,,LA,G,2025-26,2,0,22,1,21.6,24
 2026-01-14,Ukko-Pekka Luukkonen,5293,BUF,PHI,G,2025-26,2,0,20,1,20,43
 2026-01-14,Tristan Jarry,4732,,NSH,G,2025-26,4,0,23,0,2.4,30
@@ -2376,6 +2378,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Goals Against,Shutouts,Saves,Wins,FD Pts,Game
 2025-11-02,David Rittich,6901,NYI,CBJ,G,2025-26,2,0,20,1,20,27
 2025-11-02,Cam Talbot,5298,DET,SJ,G,2025-26,2,0,16,1,16.8,44
 2025-11-02,Alex Nedeljkovic,5314,SJ,DET,G,2025-26,2,0,30,0,16,48
+2025-11-02,Aleksei Kolosov,6970,PHI,CGY,G,2025-26,2,0,19,0,7.2,3
 2025-11-01,Yaroslav Askarov,5312,SJ,COL,G,2025-26,2,0,37,1,33.6,65
 2025-11-01,Ukko-Pekka Luukkonen,5293,BUF,WSH,G,2025-26,3,0,31,1,24.8,58
 2025-11-01,Stuart Skinner,5688,EDM,CHI,G,2025-26,2,0,27,1,25.6,67
@@ -2401,6 +2404,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Goals Against,Shutouts,Saves,Wins,FD Pts,Game
 2025-11-01,Casey DeSmith,5677,DAL,FLA,G,2025-26,3,0,25,0,8,36
 2025-11-01,Arturs Silovs,5817,PIT,WPG,G,2025-26,4,0,29,0,7.2,55
 2025-11-01,Anthony Stolarz,4746,,PHI,G,2025-26,2,0,31,1,28.8,33
+2025-11-01,Aleksei Kolosov,6970,PHI,TOR,G,2025-26,0,0,7,0,5.6,4
 2025-10-31,Scott Wedgewood,5811,COL,VGK,G,2025-26,2,0,21,1,20.8,56
 2025-10-31,Lukas Dostal,5684,ANH,DET,G,2025-26,2,0,28,1,26.4,79
 2025-10-31,Logan Thompson,5680,WSH,NYI,G,2025-26,2,0,20,0,8,73

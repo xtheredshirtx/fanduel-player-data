@@ -681,6 +681,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-05-14,Alex Killorn,5722,ANH,VGK,W,2025-26,0,0,0,0,0,0,0,0,34
 2026-05-13,Yakov Trenin,5447,MIN,COL,W,2025-26,0,0,0,0,1,0,0,1.6,31
 2026-05-13,William Karlsson,4825,VGK,ANH,C,2025-26,0,3,0,0,1,0,0,6.4,44
+2026-05-13,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,1,0,0,1,0,0,3.2,3
 2026-05-13,Valeri Nichushkin,5345,COL,MIN,W,2025-26,0,0,0,0,2,0,0,3.2,33
 2026-05-13,Tomas Hertl,4806,VGK,ANH,C,2025-26,1,0,1,0,1,0,0,21.6,45
 2026-05-13,Shea Theodore,4803,VGK,ANH,D,2025-26,0,4,0,0,2,0,0,9.6,45
@@ -786,6 +787,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-05-11,Zach Bogosian,5476,MIN,COL,D,2025-26,0,0,0,0,0,0,0,0,34
 2026-05-11,Yakov Trenin,5447,MIN,COL,W,2025-26,0,0,0,0,0,0,0,0,32
 2026-05-11,William Karlsson,4825,VGK,ANH,C,2025-26,1,0,0,0,2,0,0,11.2,45
+2026-05-11,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,1,2,0,0,1,0,0,12.8,4
 2026-05-11,Valeri Nichushkin,5345,COL,MIN,W,2025-26,0,2,0,0,3,0,0,8,34
 2026-05-11,Tomas Hertl,4806,VGK,ANH,C,2025-26,0,0,1,0,1,0,0,13.6,46
 2026-05-11,Shea Theodore,4803,VGK,ANH,D,2025-26,0,2,0,0,3,0,0,8,46
@@ -893,6 +895,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-05-09,Yakov Trenin,5447,MIN,COL,W,2025-26,0,1,0,0,0,0,0,1.6,33
 2026-05-09,William Karlsson,4825,VGK,ANH,C,2025-26,1,1,0,0,2,0,0,12.8,46
 2026-05-09,William Carrier,4934,CAR,PHI,W,2025-26,0,0,0,0,1,0,0,1.6,42
+2026-05-09,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,1,1,0,0,2,0,0,12.8,5
 2026-05-09,Valeri Nichushkin,5345,COL,MIN,W,2025-26,0,0,0,0,1,0,0,1.6,35
 2026-05-09,Tyson Foerster,5360,PHI,CAR,W,2025-26,0,0,1,0,2,0,0,15.2,33
 2026-05-09,Trevor Zegras,5340,PHI,CAR,C,2025-26,1,0,0,0,0,0,0,8,34
@@ -1138,6 +1141,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-05-06,Alex Killorn,5722,ANH,VGK,W,2025-26,0,1,0,0,3,0,0,6.4,38
 2026-05-05,Yakov Trenin,5447,MIN,COL,W,2025-26,0,1,0,0,0,0,0,1.6,34
 2026-05-05,William Karlsson,4825,VGK,ANH,C,2025-26,0,0,0,0,1,0,0,1.6,48
+2026-05-05,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,0,0,0,2,0,0,3.2,6
 2026-05-05,Valeri Nichushkin,5345,COL,MIN,W,2025-26,0,1,1,0,1,0,0,15.2,36
 2026-05-05,Tomas Hertl,4806,VGK,ANH,C,2025-26,0,0,0,0,3,0,0,4.8,49
 2026-05-05,Shea Theodore,4803,VGK,ANH,D,2025-26,0,5,0,0,1,0,0,9.6,49
@@ -1246,6 +1250,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-05-03,Yanni Gourde,6822,TB,MON,C,2025-26,0,1,0,0,0,0,0,1.6,14
 2026-05-03,Yakov Trenin,5447,MIN,COL,W,2025-26,1,0,0,0,1,0,0,9.6,35
 2026-05-03,William Carrier,4934,CAR,PHI,W,2025-26,0,1,0,0,0,0,0,1.6,45
+2026-05-03,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,1,1,0,2,0,0,16.8,7
 2026-05-03,Valeri Nichushkin,5345,COL,MIN,W,2025-26,2,0,0,0,2,0,0,19.2,37
 2026-05-03,Taylor Hall,4807,CAR,PHI,W,2025-26,1,0,0,0,0,0,0,8,36
 2026-05-03,Shayne Gostisbehere,4799,CAR,PHI,D,2025-26,0,1,0,0,3,0,0,6.4,45
@@ -1470,6 +1475,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-30,Zach Bogosian,5476,MIN,DAL,D,2025-26,0,2,0,0,0,0,0,3.2,37
 2026-04-30,Yakov Trenin,5447,MIN,DAL,W,2025-26,0,0,0,0,0,0,0,0,36
 2026-04-30,Wyatt Johnston,5675,DAL,MIN,C,2025-26,0,1,1,1,3,0,0,18.9,29
+2026-04-30,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,0,1,0,2,0,0,15.2,8
 2026-04-30,Troy Terry,6818,ANH,EDM,W,2025-26,2,1,1,0,5,0,0,37.6,21
 2026-04-30,Tomas Hertl,4806,VGK,UTA,C,2025-26,1,1,0,0,2,0,0,12.8,51
 2026-04-30,Tim Washe,5791,ANH,EDM,C,2025-26,0,0,0,0,0,0,0,0,38
@@ -1642,6 +1648,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-28,Zach Benson,5358,BUF,BOS,W,2025-26,0,0,0,0,2,0,0,3.2,38
 2026-04-28,Yakov Trenin,5447,MIN,DAL,W,2025-26,1,1,0,0,1,0,0,11.2,37
 2026-04-28,Wyatt Johnston,5675,DAL,MIN,C,2025-26,0,0,0,0,0,0,0,0,30
+2026-04-28,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,1,0,0,0,1,0,0,9.6,9
 2026-04-28,Tyson Kozak,5518,BUF,BOS,C,2025-26,0,0,0,0,1,0,0,1.6,20
 2026-04-28,Tyler Myers,5756,DAL,MIN,D,2025-26,0,1,0,0,1,0,0,3.2,28
 2026-04-28,Troy Terry,6818,ANH,EDM,W,2025-26,0,0,0,0,2,0,0,3.2,22
@@ -1942,6 +1949,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-25,Wyatt Johnston,5675,DAL,MIN,C,2025-26,0,0,0,0,3,0,0,4.8,31
 2026-04-25,William Carrier,4934,CAR,OTT,W,2025-26,0,1,0,0,1,0,0,3.2,46
 2026-04-25,Warren Foegele,5923,OTT,CAR,W,2025-26,0,0,0,0,0,0,0,0,16
+2026-04-25,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,0,0,0,1,0,0,1.6,10
 2026-04-25,Vasily Podkolzin,4827,EDM,ANH,W,2025-26,0,1,1,0,3,0,0,18.4,38
 2026-04-25,Tyson Foerster,5360,PHI,PIT,W,2025-26,0,1,0,0,1,0,0,3.2,39
 2026-04-25,Tyler Myers,5756,DAL,MIN,D,2025-26,0,5,0,0,6,0,0,17.6,29
@@ -2269,6 +2277,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-23,Adrian Kempe,5825,LA,COL,W,2025-26,0,0,1,1,2,0,0,15.7,29
 2026-04-22,Zach Bogosian,5476,MIN,DAL,D,2025-26,0,0,0,0,0,0,0,0,40
 2026-04-22,Wyatt Johnston,5675,DAL,MIN,C,2025-26,1,1,1,1,4,0,0,28.5,32
+2026-04-22,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,0,0,0,2,0,0,3.2,11
 2026-04-22,Tyson Foerster,5360,PHI,PIT,W,2025-26,0,0,0,0,3,0,0,4.8,40
 2026-04-22,Tyler Myers,5756,DAL,MIN,D,2025-26,0,3,0,0,0,0,0,4.8,30
 2026-04-22,Troy Terry,6818,ANH,EDM,W,2025-26,1,0,0,0,0,0,0,8,25
@@ -2517,6 +2526,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-20,Wyatt Johnston,5675,DAL,MIN,C,2025-26,0,0,2,1,6,0,0,34.1,33
 2026-04-20,William Carrier,4934,CAR,OTT,W,2025-26,0,0,0,0,1,0,0,1.6,48
 2026-04-20,Warren Foegele,5923,OTT,CAR,W,2025-26,0,0,0,0,2,0,0,3.2,18
+2026-04-20,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,1,0,0,3,0,0,6.4,12
 2026-04-20,Tyson Foerster,5360,PHI,PIT,W,2025-26,0,0,0,0,0,0,0,0,41
 2026-04-20,Tyler Myers,5756,DAL,MIN,D,2025-26,0,4,0,0,1,0,0,8,31
 2026-04-20,Troy Terry,6818,ANH,EDM,W,2025-26,1,0,2,1,5,0,0,40.5,26
@@ -2781,6 +2791,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-18,Wyatt Johnston,5675,DAL,MIN,C,2025-26,1,0,0,0,4,0,0,14.4,34
 2026-04-18,William Carrier,4934,CAR,OTT,W,2025-26,0,1,0,0,0,0,0,1.6,49
 2026-04-18,Warren Foegele,5923,OTT,CAR,W,2025-26,0,0,0,0,2,0,0,3.2,19
+2026-04-18,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,1,0,0,1,0,0,3.2,13
 2026-04-18,Tyson Foerster,5360,PHI,PIT,W,2025-26,0,1,0,0,2,0,0,4.8,42
 2026-04-18,Tyler Myers,5756,DAL,MIN,D,2025-26,0,1,0,0,1,0,0,3.2,32
 2026-04-18,Trevor Zegras,5340,PHI,PIT,C,2025-26,1,1,0,0,2,0,0,12.8,43
@@ -3292,6 +3303,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-14,Yakov Trenin,5447,MIN,ANH,W,2025-26,0,1,0,0,0,0,0,1.6,40
 2026-04-14,Wyatt Kaiser,4935,CHI,BUF,D,2025-26,0,1,0,0,0,0,0,1.6,32
 2026-04-14,William Carrier,4934,,NYI,W,2025-26,0,0,0,0,1,0,0,1.6,50
+2026-04-14,Vladimir Tarasenko,6971,MIN,ANH,W,2025-26,1,0,0,0,0,0,0,8,14
 2026-04-14,Ville Koivunen,5883,PIT,STL,W,2025-26,0,1,0,0,2,0,0,4.8,29
 2026-04-14,Viktor Arvidsson,5705,BOS,NJ,W,2025-26,0,0,1,0,1,0,0,13.6,35
 2026-04-14,Viking Gustafsson Nyberg,6886,MIN,ANH,D,2025-26,0,3,0,0,0,0,0,4.8,1
@@ -3617,6 +3629,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-13,Will Cuylle,4839,NYR,FLA,W,2025-26,0,1,0,0,0,0,0,1.6,33
 2026-04-13,Will Borgen,4930,NYR,FLA,D,2025-26,0,0,0,0,0,0,0,0,31
 2026-04-13,Vladislav Gavrikov,4841,NYR,FLA,D,2025-26,0,1,0,0,4,0,0,8,33
+2026-04-13,Vladimir Tarasenko,6971,MIN,STL,W,2025-26,1,0,0,0,2,0,0,11.2,15
 2026-04-13,Vincent Trocheck,5327,NYR,FLA,W,2025-26,0,1,0,0,4,0,0,8,35
 2026-04-13,Vincent Desharnais,5752,SJ,NSH,D,2025-26,0,0,0,0,0,0,0,0,16
 2026-04-13,Vince Dunn,5347,SEA,LA,D,2025-26,0,2,0,0,5,0,0,11.2,33
@@ -4127,6 +4140,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-11,Warren Foegele,5923,OTT,NYI,W,2025-26,0,0,0,0,1,0,0,1.6,22
 2026-04-11,Vladislav Namestnikov,5781,WPG,PHI,C,2025-26,0,1,0,0,2,0,0,4.8,9
 2026-04-11,Vladislav Gavrikov,4841,,DAL,D,2025-26,0,0,0,0,2,0,0,3.2,34
+2026-04-11,Vladimir Tarasenko,6971,MIN,NSH,W,2025-26,0,0,0,0,3,0,0,4.8,16
 2026-04-11,Vincent Trocheck,5327,NYR,DAL,W,2025-26,0,1,0,0,2,0,0,4.8,36
 2026-04-11,Vincent Desharnais,5752,SJ,VAN,D,2025-26,0,0,0,0,0,0,0,0,17
 2026-04-11,Vince Dunn,5347,SEA,CGY,D,2025-26,1,2,0,0,2,0,0,14.4,34
@@ -4646,6 +4660,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-09,Will Smith,5316,SJ,ANH,W,2025-26,0,0,0,0,0,0,0,0,40
 2026-04-09,Warren Foegele,5923,OTT,FLA,W,2025-26,0,1,0,0,1,0,0,3.2,23
 2026-04-09,Vladislav Namestnikov,5781,WPG,STL,C,2025-26,0,0,0,0,3,0,0,4.8,10
+2026-04-09,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,2,0,0,3,0,0,8,17
 2026-04-09,Vincent Desharnais,5752,SJ,ANH,D,2025-26,0,1,0,0,1,0,0,3.2,18
 2026-04-09,Vince Dunn,5347,SEA,VGK,D,2025-26,2,3,0,0,2,0,0,24,35
 2026-04-09,Vasily Podkolzin,4827,,SJ,W,2025-26,1,2,1,1,3,0,0,28.5,44
@@ -5184,6 +5199,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-07,Wyatt Johnston,5675,DAL,CGY,C,2025-26,0,1,2,1,5,0,0,34.1,39
 2026-04-07,William Carrier,4934,CAR,BOS,W,2025-26,0,0,1,0,3,0,0,16.8,53
 2026-04-07,Warren Foegele,5923,OTT,TB,W,2025-26,0,0,0,0,0,0,0,0,24
+2026-04-07,Vladimir Tarasenko,6971,MIN,SEA,W,2025-26,0,1,1,0,2,0,0,16.8,18
 2026-04-07,Vince Dunn,5347,SEA,MIN,D,2025-26,0,2,0,0,1,0,0,4.8,36
 2026-04-07,Viktor Arvidsson,5705,BOS,CAR,W,2025-26,2,1,0,0,1,0,0,19.2,37
 2026-04-07,Valeri Nichushkin,5345,COL,STL,W,2025-26,0,2,2,0,6,0,0,36.8,47
@@ -5639,6 +5655,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-05,Will Borgen,4930,NYR,WSH,D,2025-26,0,0,0,0,0,0,0,0,34
 2026-04-05,Warren Foegele,5923,OTT,CAR,W,2025-26,0,2,0,0,1,0,0,4.8,25
 2026-04-05,Vladislav Gavrikov,4841,NYR,WSH,D,2025-26,1,1,0,0,2,0,0,12.8,36
+2026-04-05,Vladimir Tarasenko,6971,MIN,DET,W,2025-26,0,0,1,0,2,0,0,15.2,19
 2026-04-05,Vincent Trocheck,5327,NYR,WSH,W,2025-26,1,0,1,0,3,0,0,24.8,38
 2026-04-05,Viktor Arvidsson,5705,BOS,PHI,W,2025-26,0,0,0,0,1,0,0,1.6,38
 2026-04-05,Victor Olofsson,4895,CGY,ANH,W,2025-26,1,0,0,0,2,0,0,11.2,25
@@ -5921,6 +5938,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-04,Will Borgen,4930,NYR,DET,D,2025-26,0,2,0,0,0,0,0,3.2,35
 2026-04-04,Warren Foegele,5923,OTT,MIN,W,2025-26,0,0,0,0,2,0,0,3.2,26
 2026-04-04,Vladislav Gavrikov,4841,NYR,DET,D,2025-26,1,1,0,0,0,0,0,9.6,37
+2026-04-04,Vladimir Tarasenko,6971,MIN,OTT,W,2025-26,1,1,0,0,1,0,0,11.2,20
 2026-04-04,Vincent Trocheck,5327,NYR,DET,W,2025-26,0,0,0,0,0,0,0,0,39
 2026-04-04,Vincent Desharnais,5752,SJ,NSH,D,2025-26,0,2,0,0,1,0,0,4.8,21
 2026-04-04,Vince Dunn,5347,SEA,CHI,D,2025-26,0,0,0,0,1,0,0,1.6,38
@@ -6509,6 +6527,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-04-02,Will Borgen,4930,NYR,MON,D,2025-26,0,0,0,0,1,0,0,1.6,36
 2026-04-02,Warren Foegele,5923,OTT,BUF,W,2025-26,1,0,0,0,0,0,0,8,27
 2026-04-02,Vladislav Gavrikov,4841,NYR,MON,D,2025-26,1,0,0,0,2,0,0,11.2,38
+2026-04-02,Vladimir Tarasenko,6971,MIN,VAN,W,2025-26,0,1,0,0,2,0,0,4.8,21
 2026-04-02,Vincent Trocheck,5327,NYR,MON,W,2025-26,1,0,0,0,2,0,0,11.2,40
 2026-04-02,Vincent Desharnais,5752,SJ,TOR,D,2025-26,0,1,0,0,1,0,0,3.2,22
 2026-04-02,Vince Dunn,5347,SEA,UTA,D,2025-26,0,1,0,0,4,0,0,8,39
@@ -7738,6 +7757,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-28,William Carrier,4934,CAR,NJ,W,2025-26,0,0,0,0,0,0,0,0,59
 2026-03-28,Will Smith,5316,SJ,CBJ,W,2025-26,2,0,0,0,3,0,0,20.8,47
 2026-03-28,Warren Foegele,5923,OTT,TB,W,2025-26,0,0,0,0,2,0,0,3.2,29
+2026-03-28,Vladimir Tarasenko,6971,MIN,BOS,W,2025-26,0,0,0,0,3,0,0,4.8,22
 2026-03-28,Vincent Desharnais,5752,SJ,CBJ,D,2025-26,0,1,0,0,2,0,0,4.8,25
 2026-03-28,Vince Dunn,5347,SEA,BUF,D,2025-26,0,1,0,0,1,0,0,3.2,41
 2026-03-28,Ville Koivunen,5883,PIT,DAL,W,2025-26,0,0,0,0,1,0,0,1.6,32
@@ -8324,6 +8344,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-26,William Eklund,5839,SJ,STL,W,2025-26,1,0,0,0,3,0,0,12.8,17
 2026-03-26,Will Smith,5316,SJ,STL,W,2025-26,0,0,0,0,0,0,0,0,48
 2026-03-26,Warren Foegele,5923,OTT,PIT,W,2025-26,0,0,0,0,1,0,0,1.6,30
+2026-03-26,Vladimir Tarasenko,6971,MIN,FLA,W,2025-26,0,0,0,0,2,0,0,3.2,23
 2026-03-26,Vincent Desharnais,5752,SJ,STL,D,2025-26,0,2,0,0,2,0,0,6.4,26
 2026-03-26,Vince Dunn,5347,SEA,TB,D,2025-26,0,1,0,0,2,0,0,4.8,42
 2026-03-26,Ville Koivunen,5883,PIT,OTT,W,2025-26,0,0,0,0,0,0,0,0,33
@@ -8831,6 +8852,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-24,William Carrier,4934,CAR,MON,W,2025-26,0,0,0,0,1,0,0,1.6,60
 2026-03-24,Will Smith,5316,SJ,NSH,W,2025-26,0,0,2,1,6,0,0,34.1,49
 2026-03-24,Warren Foegele,5923,OTT,DET,W,2025-26,0,0,0,0,1,0,0,1.6,31
+2026-03-24,Vladimir Tarasenko,6971,MIN,TB,W,2025-26,1,0,1,0,1,0,0,21.6,24
 2026-03-24,Vincent Desharnais,5752,SJ,NSH,D,2025-26,1,1,0,0,1,0,0,11.2,27
 2026-03-24,Vince Dunn,5347,SEA,FLA,D,2025-26,0,1,0,0,4,0,0,8,43
 2026-03-24,Ville Koivunen,5883,PIT,COL,W,2025-26,0,0,0,0,0,0,0,0,34
@@ -9669,6 +9691,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-21,William Eklund,5839,SJ,PHI,W,2025-26,1,1,0,0,0,0,0,9.6,19
 2026-03-21,Will Smith,5316,SJ,PHI,W,2025-26,0,0,0,0,5,0,0,8,50
 2026-03-21,Warren Foegele,5923,OTT,TOR,W,2025-26,0,1,1,0,1,0,0,15.2,33
+2026-03-21,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,0,0,1,0,2,0,0,15.2,25
 2026-03-21,Vince Dunn,5347,SEA,CBJ,D,2025-26,0,1,1,0,2,0,0,16.8,44
 2026-03-21,Viktor Arvidsson,5705,BOS,DET,W,2025-26,0,2,0,0,4,0,0,9.6,46
 2026-03-21,Victor Olofsson,4895,CGY,FLA,W,2025-26,0,0,1,0,6,0,0,21.6,32
@@ -10227,6 +10250,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-19,Will Borgen,4930,,CBJ,D,2025-26,0,0,0,0,1,0,0,1.6,43
 2026-03-19,Warren Foegele,5923,OTT,NYI,W,2025-26,0,1,1,0,1,0,0,15.2,34
 2026-03-19,Vladislav Gavrikov,4841,,CBJ,D,2025-26,0,0,0,0,1,0,0,1.6,45
+2026-03-19,Vladimir Tarasenko,6971,MIN,CHI,W,2025-26,0,1,0,0,3,0,0,6.4,26
 2026-03-19,Vincent Trocheck,5327,NYR,CBJ,W,2025-26,0,1,1,0,2,0,0,16.8,47
 2026-03-19,Vincent Desharnais,5752,SJ,BUF,D,2025-26,0,4,0,0,1,0,0,8,28
 2026-03-19,Vince Dunn,5347,SEA,NSH,D,2025-26,0,3,0,0,3,0,0,9.6,45
@@ -10797,6 +10821,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-17,William Eklund,5839,SJ,EDM,W,2025-26,0,0,0,0,0,0,0,0,21
 2026-03-17,William Carrier,4934,CAR,CBJ,W,2025-26,0,0,0,0,1,0,0,1.6,64
 2026-03-17,Will Smith,5316,SJ,EDM,W,2025-26,0,0,0,0,1,0,0,1.6,52
+2026-03-17,Vladimir Tarasenko,6971,MIN,CHI,W,2025-26,0,1,1,1,2,0,0,17.3,27
 2026-03-17,Vincent Desharnais,5752,SJ,EDM,D,2025-26,0,2,0,0,0,0,0,3.2,29
 2026-03-17,Vince Dunn,5347,SEA,TB,D,2025-26,0,1,0,0,1,0,0,3.2,46
 2026-03-17,Viktor Arvidsson,5705,BOS,MON,W,2025-26,1,1,0,0,2,0,0,12.8,48
@@ -11239,6 +11264,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-15,William Eklund,5839,SJ,OTT,W,2025-26,0,2,0,0,2,0,0,6.4,22
 2026-03-15,Will Smith,5316,SJ,OTT,W,2025-26,0,0,0,0,1,0,0,1.6,53
 2026-03-15,Warren Foegele,5923,OTT,SJ,W,2025-26,1,1,1,0,2,0,0,24.8,36
+2026-03-15,Vladimir Tarasenko,6971,MIN,TOR,W,2025-26,0,0,2,0,4,0,0,30.4,28
 2026-03-15,Vincent Desharnais,5752,SJ,OTT,D,2025-26,1,1,0,0,0,0,0,9.6,30
 2026-03-15,Vince Dunn,5347,SEA,FLA,D,2025-26,1,2,0,0,1,0,0,12.8,47
 2026-03-15,Victor Mancini,4962,VAN,SEA,D,2025-26,0,1,0,0,0,0,0,1.6,17
@@ -11461,6 +11487,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-14,Will Borgen,4930,,MIN,D,2025-26,0,4,0,0,0,0,0,6.4,46
 2026-03-14,Warren Foegele,5923,OTT,ANH,W,2025-26,0,0,0,0,1,0,0,1.6,37
 2026-03-14,Vladislav Gavrikov,4841,,MIN,D,2025-26,2,0,1,0,1,0,0,29.6,48
+2026-03-14,Vladimir Tarasenko,6971,MIN,NYR,W,2025-26,1,2,0,0,2,0,0,14.4,29
 2026-03-14,Vincent Trocheck,5327,NYR,MIN,W,2025-26,0,2,1,0,3,0,0,20,50
 2026-03-14,Vincent Desharnais,5752,SJ,MON,D,2025-26,0,4,0,0,0,0,0,6.4,31
 2026-03-14,Vince Dunn,5347,SEA,VAN,D,2025-26,0,1,0,0,5,0,0,9.6,48
@@ -12033,6 +12060,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-12,William Eklund,5839,SJ,BOS,W,2025-26,1,1,1,0,3,0,0,26.4,24
 2026-03-12,William Carrier,4934,CAR,STL,W,2025-26,0,0,0,0,3,0,0,4.8,66
 2026-03-12,Will Smith,5316,SJ,BOS,W,2025-26,0,0,0,0,3,0,0,4.8,55
+2026-03-12,Vladimir Tarasenko,6971,MIN,PHI,W,2025-26,0,0,0,0,1,0,0,1.6,30
 2026-03-12,Vincent Trocheck,5327,NYR,WPG,W,2025-26,2,3,0,0,1,0,0,22.4,51
 2026-03-12,Vincent Desharnais,5752,SJ,BOS,D,2025-26,0,3,0,0,0,0,0,4.8,32
 2026-03-12,Vince Dunn,5347,SEA,COL,D,2025-26,0,0,0,0,4,0,0,6.4,49
@@ -12534,6 +12562,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-10,Will Cuylle,4839,NYR,CGY,W,2025-26,0,1,0,0,2,0,0,4.8,50
 2026-03-10,Will Borgen,4930,NYR,CGY,D,2025-26,1,0,0,0,2,0,0,11.2,48
 2026-03-10,Vladislav Gavrikov,4841,NYR,CGY,D,2025-26,0,1,0,0,2,0,0,4.8,50
+2026-03-10,Vladimir Tarasenko,6971,MIN,UTA,W,2025-26,2,0,0,0,2,0,0,19.2,31
 2026-03-10,Vincent Trocheck,5327,NYR,CGY,W,2025-26,0,0,0,0,1,0,0,1.6,52
 2026-03-10,Vincent Desharnais,5752,SJ,BUF,D,2025-26,0,2,0,0,1,0,0,4.8,33
 2026-03-10,Vince Dunn,5347,SEA,NSH,D,2025-26,1,1,0,0,2,0,0,12.8,50
@@ -13135,6 +13164,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-08,Wyatt Kaiser,4935,CHI,DAL,D,2025-26,0,2,0,0,1,0,0,4.8,49
 2026-03-08,Wyatt Johnston,5675,DAL,CHI,C,2025-26,0,1,0,0,2,0,0,4.8,54
 2026-03-08,William Nylander,4737,TOR,TB,W,2025-26,1,0,0,0,2,0,0,11.2,51
+2026-03-08,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,0,0,0,3,0,0,4.8,32
 2026-03-08,Ville Koivunen,5883,PIT,BOS,W,2025-26,0,0,0,0,0,0,0,0,39
 2026-03-08,Viktor Arvidsson,5705,BOS,PIT,W,2025-26,2,1,0,0,1,0,0,19.2,53
 2026-03-08,Victor Mancini,4962,,WPG,D,2025-26,0,2,0,0,0,0,0,3.2,20
@@ -13790,6 +13820,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-06,Will Cuylle,4839,NYR,TOR,W,2025-26,0,1,2,0,5,0,0,33.6,53
 2026-03-06,Will Borgen,4930,NYR,TOR,D,2025-26,0,1,0,0,0,0,0,1.6,51
 2026-03-06,Vladislav Gavrikov,4841,NYR,TOR,D,2025-26,0,1,1,1,2,0,0,17.3,53
+2026-03-06,Vladimir Tarasenko,6971,MIN,VGK,W,2025-26,0,0,1,0,2,0,0,15.2,33
 2026-03-06,Vincent Iorio,4957,NYR,TOR,D,2025-26,0,0,0,0,3,0,0,4.8,3
 2026-03-06,Vincent Desharnais,5752,SJ,STL,D,2025-26,0,0,0,0,0,0,0,0,35
 2026-03-06,Ville Heinola,5018,WPG,TB,D,2025-26,0,1,0,0,1,0,0,3.2,5
@@ -14459,6 +14490,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-03,Will Cuylle,4839,,CBJ,W,2025-26,1,0,0,0,3,0,0,12.8,54
 2026-03-03,Will Borgen,4930,,CBJ,D,2025-26,1,1,1,0,3,0,0,26.4,52
 2026-03-03,Vladislav Gavrikov,4841,,CBJ,D,2025-26,0,0,1,0,2,0,0,15.2,54
+2026-03-03,Vladimir Tarasenko,6971,MIN,TB,W,2025-26,0,0,0,0,0,0,0,0,34
 2026-03-03,Vincent Iorio,4957,,CBJ,D,2025-26,0,2,0,0,1,0,0,4.8,4
 2026-03-03,Vincent Desharnais,5752,SJ,MON,D,2025-26,0,2,0,0,0,0,0,3.2,36
 2026-03-03,Viktor Arvidsson,5705,BOS,PIT,W,2025-26,0,0,0,0,1,0,0,1.6,56
@@ -14971,6 +15003,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-03-01,William Nylander,4737,,OTT,W,2025-26,0,0,1,0,3,0,0,16.8,55
 2026-03-01,William Eklund,5839,SJ,WPG,W,2025-26,1,1,0,0,5,0,0,17.6,29
 2026-03-01,Will Smith,5316,SJ,WPG,W,2025-26,0,0,1,0,4,0,0,18.4,60
+2026-03-01,Vladimir Tarasenko,6971,MIN,STL,W,2025-26,0,0,0,0,1,0,0,1.6,35
 2026-03-01,Vincent Desharnais,5752,SJ,WPG,D,2025-26,0,0,0,0,2,0,0,3.2,37
 2026-03-01,Tyler Toffoli,5355,SJ,WPG,W,2025-26,0,0,0,0,3,0,0,4.8,57
 2026-03-01,Tyler Pitlick,6475,MIN,STL,W,2025-26,0,2,0,0,0,0,0,3.2,15
@@ -15628,6 +15661,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-02-27,Will Borgen,4930,,PHI,D,2025-26,1,2,0,0,2,0,0,14.4,54
 2026-02-27,Vladislav Namestnikov,5781,WPG,ANH,C,2025-26,0,0,0,0,0,0,0,0,12
 2026-02-27,Vladislav Gavrikov,4841,,PHI,D,2025-26,0,0,0,0,1,0,0,1.6,56
+2026-02-27,Vladimir Tarasenko,6971,MIN,UTA,W,2025-26,1,0,0,0,1,0,0,9.6,36
 2026-02-27,Vincent Iorio,4957,,PHI,D,2025-26,0,0,0,0,1,0,0,1.6,5
 2026-02-27,Victor Olofsson,4895,,MIN,W,2025-26,0,0,0,0,0,0,0,0,42
 2026-02-27,Uvis Balinskis,4933,FLA,TOR,D,2025-26,0,0,0,0,1,0,0,1.6,21
@@ -15815,6 +15849,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-02-26,William Carrier,4934,CAR,TB,W,2025-26,0,1,0,0,2,0,0,4.8,73
 2026-02-26,Will Smith,5316,SJ,CGY,W,2025-26,0,0,0,0,2,0,0,3.2,62
 2026-02-26,Warren Foegele,5923,LA,EDM,W,2025-26,0,0,1,0,4,0,0,18.4,43
+2026-02-26,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,0,0,0,1,0,0,1.6,37
 2026-02-26,Vincent Trocheck,5327,NYR,PHI,W,2025-26,1,0,0,0,1,0,0,9.6,57
 2026-02-26,Vincent Desharnais,5752,SJ,CGY,D,2025-26,0,0,0,0,3,0,0,4.8,39
 2026-02-26,Vince Dunn,5347,SEA,STL,D,2025-26,0,0,0,0,2,0,0,3.2,55
@@ -16706,6 +16741,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-02-04,William Eklund,5839,SJ,COL,W,2025-26,0,1,0,0,2,0,0,4.8,32
 2026-02-04,Will Smith,5316,SJ,COL,W,2025-26,0,0,0,0,2,0,0,3.2,63
 2026-02-04,Vladislav Namestnikov,5781,WPG,MON,C,2025-26,0,2,0,0,4,0,0,9.6,14
+2026-02-04,Vladimir Tarasenko,6971,MIN,NSH,W,2025-26,0,0,1,0,5,0,0,20,38
 2026-02-04,Vincent Desharnais,5752,SJ,COL,D,2025-26,0,3,0,0,0,0,0,4.8,40
 2026-02-04,Vince Dunn,5347,SEA,LA,D,2025-26,0,0,1,1,4,0,0,18.9,57
 2026-02-04,Viktor Arvidsson,5705,BOS,FLA,W,2025-26,0,0,0,0,1,0,0,1.6,59
@@ -17266,6 +17302,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-02-02,William Eklund,5839,SJ,CHI,W,2025-26,1,0,0,0,0,0,0,8,33
 2026-02-02,Will Smith,5316,SJ,CHI,W,2025-26,0,0,1,0,3,0,0,16.8,64
 2026-02-02,Vladislav Namestnikov,5781,WPG,DAL,C,2025-26,0,0,0,0,0,0,0,0,15
+2026-02-02,Vladimir Tarasenko,6971,MIN,MON,W,2025-26,0,2,0,0,2,0,0,6.4,39
 2026-02-02,Vincent Desharnais,5752,SJ,CHI,D,2025-26,1,0,0,0,1,0,0,9.6,41
 2026-02-02,Valeri Nichushkin,5345,COL,DET,W,2025-26,0,2,0,0,2,0,0,6.4,69
 2026-02-02,Tyson Kozak,5518,BUF,FLA,C,2025-26,0,1,0,0,1,0,0,3.2,36
@@ -17696,6 +17733,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-31,Will Borgen,4930,NYR,PIT,D,2025-26,0,2,0,0,1,0,0,4.8,56
 2026-01-31,Vladislav Namestnikov,5781,WPG,FLA,C,2025-26,0,2,0,0,0,0,0,3.2,16
 2026-01-31,Vladislav Gavrikov,4841,NYR,PIT,D,2025-26,1,1,1,0,1,0,0,23.2,58
+2026-01-31,Vladimir Tarasenko,6971,MIN,EDM,W,2025-26,0,0,1,0,1,0,0,13.6,40
 2026-01-31,Vincent Trocheck,5327,NYR,PIT,W,2025-26,2,0,1,0,1,0,0,29.6,59
 2026-01-31,Vincent Iorio,4957,,PIT,D,2025-26,0,0,0,0,0,0,0,0,7
 2026-01-31,Vincent Desharnais,5752,SJ,CGY,D,2025-26,0,0,0,0,0,0,0,0,42
@@ -18225,6 +18263,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-29,Warren Foegele,5923,LA,BUF,W,2025-26,0,0,0,0,2,0,0,3.2,45
 2026-01-29,Vladislav Namestnikov,5781,WPG,TB,C,2025-26,0,0,0,0,1,0,0,1.6,17
 2026-01-29,Vladislav Gavrikov,4841,NYR,NYI,D,2025-26,1,1,0,0,2,0,0,12.8,59
+2026-01-29,Vladimir Tarasenko,6971,MIN,CGY,W,2025-26,1,2,0,0,1,0,0,12.8,41
 2026-01-29,Vincent Trocheck,5327,NYR,NYI,W,2025-26,0,0,0,0,0,0,0,0,60
 2026-01-29,Vincent Desharnais,5752,SJ,EDM,D,2025-26,0,1,0,0,0,0,0,1.6,43
 2026-01-29,Vince Dunn,5347,SEA,TOR,D,2025-26,0,0,0,0,1,0,0,1.6,60
@@ -18803,6 +18842,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-27,Will Smith,5316,SJ,VAN,W,2025-26,2,0,1,1,1,0,0,30.1,67
 2026-01-27,Warren Foegele,5923,LA,DET,W,2025-26,0,0,0,0,4,0,0,6.4,46
 2026-01-27,Vladislav Namestnikov,5781,WPG,NJ,C,2025-26,1,2,0,0,3,0,0,16,18
+2026-01-27,Vladimir Tarasenko,6971,MIN,CHI,W,2025-26,0,0,0,0,3,0,0,4.8,42
 2026-01-27,Vincent Desharnais,5752,SJ,VAN,D,2025-26,0,4,0,0,0,0,0,6.4,44
 2026-01-27,Vince Dunn,5347,SEA,WSH,D,2025-26,0,1,0,0,1,0,0,3.2,61
 2026-01-27,Viktor Arvidsson,5705,BOS,NSH,W,2025-26,0,2,0,0,3,0,0,8,62
@@ -19466,6 +19506,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-24,Yakov Trenin,5447,MIN,FLA,W,2025-26,0,1,0,0,0,0,0,1.6,69
 2026-01-24,William Carrier,4934,CAR,OTT,W,2025-26,0,0,1,0,1,0,0,13.6,79
 2026-01-24,Vladislav Namestnikov,5781,WPG,DET,C,2025-26,0,0,0,0,3,0,0,4.8,19
+2026-01-24,Vladimir Tarasenko,6971,MIN,FLA,W,2025-26,0,1,0,0,2,0,0,4.8,43
 2026-01-24,Viktor Arvidsson,5705,BOS,MON,W,2025-26,0,2,1,1,4,0,0,22.1,64
 2026-01-24,Vasily Podkolzin,4827,EDM,WSH,W,2025-26,0,1,0,0,3,0,0,6.4,70
 2026-01-24,Tyson Kozak,5518,BUF,NYI,C,2025-26,0,0,0,0,0,0,0,0,40
@@ -20044,6 +20085,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-22,Wyatt Johnston,5675,DAL,CBJ,C,2025-26,0,1,0,0,3,0,0,6.4,66
 2026-01-22,William Carrier,4934,CAR,CHI,W,2025-26,0,1,0,0,3,0,0,6.4,80
 2026-01-22,Vladislav Namestnikov,5781,WPG,FLA,C,2025-26,0,1,0,0,0,0,0,1.6,20
+2026-01-22,Vladimir Tarasenko,6971,MIN,DET,W,2025-26,0,0,0,0,3,0,0,4.8,44
 2026-01-22,Viktor Arvidsson,5705,BOS,VGK,W,2025-26,0,1,0,0,5,0,0,9.6,65
 2026-01-22,Vasily Podkolzin,4827,EDM,PIT,W,2025-26,0,0,0,0,2,0,0,3.2,71
 2026-01-22,Tyler Pitlick,6475,MIN,DET,W,2025-26,0,2,0,0,0,0,0,3.2,19
@@ -20510,6 +20552,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-20,Warren Foegele,5923,LA,NYR,W,2025-26,0,1,0,0,2,0,0,4.8,47
 2026-01-20,Vladislav Namestnikov,5781,WPG,STL,C,2025-26,0,1,0,0,1,0,0,3.2,21
 2026-01-20,Vladislav Gavrikov,4841,NYR,LA,D,2025-26,1,5,0,0,1,0,0,17.6,63
+2026-01-20,Vladimir Tarasenko,6971,MIN,MON,W,2025-26,0,1,2,2,3,0,0,31.4,45
 2026-01-20,Vincent Trocheck,5327,NYR,LA,W,2025-26,1,2,0,0,5,0,0,19.2,64
 2026-01-20,Vincent Desharnais,5752,SJ,TB,D,2025-26,0,3,0,0,1,0,0,6.4,46
 2026-01-20,Viktor Arvidsson,5705,BOS,DAL,W,2025-26,0,0,0,0,2,0,0,3.2,66
@@ -20776,6 +20819,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-19,Will Borgen,4930,NYR,ANH,D,2025-26,0,0,0,0,0,0,0,0,62
 2026-01-19,Vladislav Namestnikov,5781,WPG,CHI,C,2025-26,0,0,0,0,1,0,0,1.6,22
 2026-01-19,Vladislav Gavrikov,4841,NYR,ANH,D,2025-26,0,1,1,1,3,0,0,18.9,64
+2026-01-19,Vladimir Tarasenko,6971,MIN,TOR,W,2025-26,1,1,2,1,4,0,0,40.5,46
 2026-01-19,Vincent Trocheck,5327,NYR,ANH,W,2025-26,2,1,0,0,2,0,0,20.8,65
 2026-01-19,Vincent Desharnais,5752,SJ,FLA,D,2025-26,0,1,1,0,2,0,0,16.8,47
 2026-01-19,Vince Dunn,5347,SEA,PIT,D,2025-26,0,2,0,0,2,0,0,6.4,65
@@ -21224,6 +21268,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-17,Warren Foegele,5923,LA,ANH,W,2025-26,0,0,0,0,0,0,0,0,48
 2026-01-17,Vladislav Namestnikov,5781,WPG,TOR,C,2025-26,2,0,0,0,2,0,0,19.2,23
 2026-01-17,Vladislav Gavrikov,4841,NYR,PHI,D,2025-26,0,0,0,0,0,0,0,0,65
+2026-01-17,Vladimir Tarasenko,6971,MIN,BUF,W,2025-26,1,0,1,0,5,0,0,28,47
 2026-01-17,Vincent Trocheck,5327,NYR,PHI,W,2025-26,2,2,0,0,3,0,0,24,66
 2026-01-17,Vince Dunn,5347,SEA,UTA,D,2025-26,1,1,0,0,2,0,0,12.8,66
 2026-01-17,Viktor Arvidsson,5705,BOS,CHI,W,2025-26,0,0,1,0,4,0,0,18.4,67
@@ -21822,6 +21867,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-15,William Nylander,4737,TOR,VGK,W,2025-26,1,0,1,0,1,0,0,21.6,61
 2026-01-15,William Eklund,5839,SJ,WSH,W,2025-26,1,0,0,0,1,0,0,9.6,41
 2026-01-15,Vladislav Namestnikov,5781,WPG,MIN,C,2025-26,0,0,0,0,0,0,0,0,24
+2026-01-15,Vladimir Tarasenko,6971,MIN,WPG,W,2025-26,1,1,0,0,3,0,0,14.4,48
 2026-01-15,Vince Dunn,5347,SEA,BOS,D,2025-26,1,1,0,0,1,0,0,11.2,67
 2026-01-15,Viktor Arvidsson,5705,BOS,SEA,W,2025-26,0,1,1,0,3,0,0,18.4,68
 2026-01-15,Vasily Podkolzin,4827,EDM,NYI,W,2025-26,0,0,0,0,2,0,0,3.2,75
@@ -22637,6 +22683,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-12,Will Borgen,4930,NYR,SEA,D,2025-26,0,0,0,0,2,0,0,3.2,65
 2026-01-12,Warren Foegele,5923,LA,DAL,W,2025-26,0,0,0,0,1,0,0,1.6,51
 2026-01-12,Vladislav Gavrikov,4841,NYR,SEA,D,2025-26,0,0,0,0,2,0,0,3.2,67
+2026-01-12,Vladimir Tarasenko,6971,MIN,NJ,W,2025-26,0,0,0,0,2,0,0,3.2,49
 2026-01-12,Vincent Trocheck,5327,NYR,SEA,W,2025-26,0,0,0,0,2,0,0,3.2,68
 2026-01-12,Vincent Iorio,4957,SJ,VGK,D,2025-26,0,2,0,0,1,0,0,4.8,9
 2026-01-12,Vince Dunn,5347,SEA,NYR,D,2025-26,0,1,0,0,2,0,0,4.8,69
@@ -23111,6 +23158,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-10,Will Borgen,4930,NYR,BOS,D,2025-26,0,0,0,0,2,0,0,3.2,66
 2026-01-10,Warren Foegele,5923,LA,EDM,W,2025-26,0,1,0,0,4,0,0,8,52
 2026-01-10,Vladislav Gavrikov,4841,NYR,BOS,D,2025-26,0,1,0,0,2,0,0,4.8,68
+2026-01-10,Vladimir Tarasenko,6971,MIN,NYI,W,2025-26,0,0,0,0,0,0,0,0,50
 2026-01-10,Vincent Trocheck,5327,NYR,BOS,W,2025-26,1,2,0,0,2,0,0,14.4,69
 2026-01-10,Vincent Iorio,4957,,DAL,D,2025-26,0,2,0,0,1,0,0,4.8,10
 2026-01-10,Vince Dunn,5347,SEA,CAR,D,2025-26,0,0,0,0,1,0,0,1.6,70
@@ -23680,6 +23728,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-08,Will Cuylle,4839,NYR,BUF,W,2025-26,0,1,0,0,3,0,0,6.4,69
 2026-01-08,Will Borgen,4930,NYR,BUF,D,2025-26,0,3,0,0,0,0,0,4.8,67
 2026-01-08,Vladislav Gavrikov,4841,NYR,BUF,D,2025-26,0,1,0,0,4,0,0,8,69
+2026-01-08,Vladimir Tarasenko,6971,MIN,SEA,W,2025-26,0,0,0,0,1,0,0,1.6,51
 2026-01-08,Vincent Trocheck,5327,NYR,BUF,W,2025-26,0,1,1,0,3,0,0,18.4,70
 2026-01-08,Vincent Iorio,4957,,LA,D,2025-26,0,3,0,0,0,0,0,4.8,11
 2026-01-08,Vince Dunn,5347,SEA,MIN,D,2025-26,2,2,0,0,4,0,0,25.6,71
@@ -24553,6 +24602,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-05,Will Borgen,4930,NYR,UTA,D,2025-26,0,1,0,0,0,0,0,1.6,68
 2026-01-05,Warren Foegele,5923,LA,MIN,W,2025-26,0,0,1,0,5,0,0,20,55
 2026-01-05,Vladislav Gavrikov,4841,NYR,UTA,D,2025-26,0,2,0,0,4,0,0,9.6,70
+2026-01-05,Vladimir Tarasenko,6971,MIN,LA,W,2025-26,0,1,0,0,3,0,0,6.4,52
 2026-01-05,Vincent Trocheck,5327,NYR,UTA,W,2025-26,0,2,1,1,2,0,0,18.9,71
 2026-01-05,Vince Dunn,5347,SEA,CGY,D,2025-26,0,2,1,0,1,0,0,16.8,73
 2026-01-05,Tyler Kleven,5898,OTT,DET,D,2025-26,0,0,0,0,2,0,0,3.2,70
@@ -24906,6 +24956,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-03,William Carrier,4934,CAR,COL,W,2025-26,0,0,0,0,2,0,0,3.2,86
 2026-01-03,Warren Foegele,5923,LA,MIN,W,2025-26,0,0,0,0,1,0,0,1.6,56
 2026-01-03,Vladislav Namestnikov,5781,WPG,OTT,C,2025-26,0,1,0,0,0,0,0,1.6,29
+2026-01-03,Vladimir Tarasenko,6971,MIN,LA,W,2025-26,0,0,0,0,0,0,0,0,53
 2026-01-03,Vincent Iorio,4957,,TB,D,2025-26,0,4,0,0,0,0,0,6.4,13
 2026-01-03,Viktor Arvidsson,5705,BOS,VAN,W,2025-26,0,1,0,0,1,0,0,3.2,74
 2026-01-03,Victor Olofsson,4895,COL,CAR,W,2025-26,0,1,0,0,2,0,0,4.8,59
@@ -25333,6 +25384,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2026-01-02,Will Cuylle,4839,NYR,FLA,W,2025-26,0,0,0,0,2,0,0,3.2,71
 2026-01-02,Will Borgen,4930,NYR,FLA,D,2025-26,0,2,0,0,0,0,0,3.2,69
 2026-01-02,Vladislav Gavrikov,4841,NYR,FLA,D,2025-26,0,5,0,0,0,0,0,8,71
+2026-01-02,Vladimir Tarasenko,6971,MIN,ANH,W,2025-26,0,0,0,0,3,0,0,4.8,54
 2026-01-02,Vincent Trocheck,5327,NYR,FLA,W,2025-26,2,0,0,0,1,0,0,17.6,72
 2026-01-02,Vince Dunn,5347,SEA,VAN,D,2025-26,0,3,0,0,1,0,0,6.4,74
 2026-01-02,Tyler Myers,5756,VAN,SEA,D,2025-26,0,1,0,0,1,0,0,3.2,66
@@ -25748,6 +25800,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-31,Will Borgen,4930,NYR,WSH,D,2025-26,0,4,0,0,2,0,0,9.6,70
 2025-12-31,Vladislav Namestnikov,5781,WPG,DET,C,2025-26,0,1,0,0,0,0,0,1.6,31
 2025-12-31,Vladislav Gavrikov,4841,NYR,WSH,D,2025-26,0,3,0,0,1,0,0,6.4,72
+2025-12-31,Vladimir Tarasenko,6971,MIN,SJ,W,2025-26,0,0,1,0,1,0,0,13.6,55
 2025-12-31,Vincent Trocheck,5327,NYR,WSH,W,2025-26,0,0,1,0,1,0,0,13.6,73
 2025-12-31,Vincent Iorio,4957,,MIN,D,2025-26,0,1,0,0,0,0,0,1.6,14
 2025-12-31,Viktor Arvidsson,5705,BOS,EDM,W,2025-26,2,0,0,0,0,0,0,16,75
@@ -26256,6 +26309,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-29,Warren Foegele,5923,LA,COL,W,2025-26,0,0,0,0,3,0,0,4.8,58
 2025-12-29,Vladislav Namestnikov,5781,WPG,EDM,C,2025-26,0,0,0,0,0,0,0,0,32
 2025-12-29,Vladislav Gavrikov,4841,NYR,CAR,D,2025-26,0,1,1,1,3,0,0,18.9,73
+2025-12-29,Vladimir Tarasenko,6971,MIN,VGK,W,2025-26,0,0,0,0,2,0,0,3.2,56
 2025-12-29,Vincent Trocheck,5327,NYR,CAR,W,2025-26,1,0,0,0,2,0,0,11.2,74
 2025-12-29,Vince Dunn,5347,SEA,VAN,D,2025-26,1,0,0,0,3,0,0,12.8,76
 2025-12-29,Viktor Arvidsson,5705,BOS,CGY,W,2025-26,0,0,0,0,4,0,0,6.4,76
@@ -26801,6 +26855,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-27,Vladislav Namestnikov,5781,WPG,MIN,C,2025-26,0,0,0,0,0,0,0,0,33
 2025-12-27,Vladislav Kolyachonok,6812,BOS,BUF,D,2025-26,0,0,0,0,1,0,0,1.6,3
 2025-12-27,Vladislav Gavrikov,4841,NYR,NYI,D,2025-26,0,0,0,0,1,0,0,1.6,74
+2025-12-27,Vladimir Tarasenko,6971,MIN,WPG,W,2025-26,0,1,0,0,0,0,0,1.6,57
 2025-12-27,Vincent Trocheck,5327,NYR,NYI,W,2025-26,0,0,0,0,3,0,0,4.8,75
 2025-12-27,Viktor Arvidsson,5705,BOS,BUF,W,2025-26,0,0,0,0,1,0,0,1.6,77
 2025-12-27,Victor Olofsson,4895,COL,VGK,W,2025-26,0,0,0,0,0,0,0,0,62
@@ -27231,6 +27286,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-23,Warren Foegele,5923,LA,SEA,W,2025-26,0,0,0,0,0,0,0,0,60
 2025-12-23,Vladislav Kolyachonok,6812,BOS,MON,D,2025-26,0,3,0,0,1,0,0,6.4,4
 2025-12-23,Vladislav Gavrikov,4841,NYR,WSH,D,2025-26,0,4,0,0,1,0,0,8,75
+2025-12-23,Vladimir Tarasenko,6971,MIN,NSH,W,2025-26,0,0,0,0,0,0,0,0,58
 2025-12-23,Vincent Trocheck,5327,NYR,WSH,W,2025-26,1,1,2,0,2,0,0,36.8,76
 2025-12-23,Ville Koivunen,5883,PIT,TOR,W,2025-26,0,0,0,0,0,0,0,0,44
 2025-12-23,Viktor Arvidsson,5705,BOS,MON,W,2025-26,1,0,0,0,2,0,0,11.2,78
@@ -27786,6 +27842,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-21,Will Borgen,4930,NYR,NSH,D,2025-26,0,3,0,0,0,0,0,4.8,74
 2025-12-21,Vladislav Namestnikov,5781,WPG,UTA,C,2025-26,0,0,0,0,0,0,0,0,34
 2025-12-21,Vladislav Gavrikov,4841,NYR,NSH,D,2025-26,0,1,0,0,2,0,0,4.8,76
+2025-12-21,Vladimir Tarasenko,6971,MIN,COL,W,2025-26,0,1,0,0,1,0,0,3.2,59
 2025-12-21,Vincent Trocheck,5327,NYR,NSH,W,2025-26,0,1,0,0,0,0,0,1.6,77
 2025-12-21,Vincent Iorio,4957,,SEA,D,2025-26,0,0,0,0,0,0,0,0,17
 2025-12-21,Ville Koivunen,5883,PIT,MON,W,2025-26,0,0,0,0,0,0,0,0,45
@@ -28093,6 +28150,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-20,Will Cuylle,4839,NYR,PHI,W,2025-26,1,0,0,0,1,0,0,9.6,77
 2025-12-20,Will Borgen,4930,NYR,PHI,D,2025-26,0,0,0,0,0,0,0,0,75
 2025-12-20,Vladislav Gavrikov,4841,NYR,PHI,D,2025-26,0,2,0,0,0,0,0,3.2,77
+2025-12-20,Vladimir Tarasenko,6971,MIN,EDM,W,2025-26,1,0,1,0,4,0,0,26.4,60
 2025-12-20,Vincent Trocheck,5327,NYR,PHI,W,2025-26,0,0,1,0,4,0,0,18.4,78
 2025-12-20,Vince Dunn,5347,SEA,SJ,D,2025-26,0,2,0,0,0,0,0,3.2,79
 2025-12-20,Ville Koivunen,5883,PIT,MON,W,2025-26,0,0,0,0,2,0,0,3.2,46
@@ -28690,6 +28748,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-18,Will Borgen,4930,NYR,STL,D,2025-26,0,1,0,0,3,0,0,6.4,76
 2025-12-18,Warren Foegele,5923,LA,TB,W,2025-26,0,0,0,0,1,0,0,1.6,62
 2025-12-18,Vladislav Gavrikov,4841,NYR,STL,D,2025-26,1,1,0,0,3,0,0,14.4,78
+2025-12-18,Vladimir Tarasenko,6971,MIN,CBJ,W,2025-26,0,0,1,0,3,0,0,16.8,61
 2025-12-18,Vincent Trocheck,5327,NYR,STL,W,2025-26,1,1,0,0,4,0,0,16,79
 2025-12-18,Vince Dunn,5347,SEA,CGY,D,2025-26,0,2,0,0,4,0,0,9.6,80
 2025-12-18,Vasily Podkolzin,4827,EDM,BOS,W,2025-26,0,0,0,0,0,0,0,0,88
@@ -29185,6 +29244,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-16,Will Cuylle,4839,NYR,VAN,W,2025-26,0,0,0,0,0,0,0,0,79
 2025-12-16,Will Borgen,4930,NYR,VAN,D,2025-26,0,0,0,0,0,0,0,0,77
 2025-12-16,Vladislav Gavrikov,4841,NYR,VAN,D,2025-26,0,0,0,0,0,0,0,0,79
+2025-12-16,Vladimir Tarasenko,6971,MIN,WSH,W,2025-26,1,0,2,0,4,0,0,38.4,62
 2025-12-16,Vincent Trocheck,5327,NYR,VAN,W,2025-26,0,1,0,0,3,0,0,6.4,80
 2025-12-16,Vince Dunn,5347,SEA,COL,D,2025-26,1,3,0,0,4,0,0,19.2,81
 2025-12-16,Victor Olofsson,4895,COL,SEA,W,2025-26,0,0,0,0,0,0,0,0,66
@@ -29670,6 +29730,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-14,Zach Benson,5358,BUF,SEA,W,2025-26,0,0,1,0,2,0,0,15.2,89
 2025-12-14,Yakov Trenin,5447,MIN,BOS,W,2025-26,0,0,0,0,1,0,0,1.6,89
 2025-12-14,William Carrier,4934,CAR,PHI,W,2025-26,0,0,1,0,4,0,0,18.4,94
+2025-12-14,Vladimir Tarasenko,6971,MIN,BOS,W,2025-26,0,0,0,0,2,0,0,3.2,63
 2025-12-14,Vince Dunn,5347,SEA,BUF,D,2025-26,1,2,0,0,1,0,0,12.8,82
 2025-12-14,Ville Koivunen,5883,PIT,UTA,W,2025-26,0,0,0,0,0,0,0,0,47
 2025-12-14,Vasily Podkolzin,4827,EDM,MON,W,2025-26,0,1,0,0,0,0,0,1.6,90
@@ -29890,6 +29951,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-13,Warren Foegele,5923,LA,CGY,W,2025-26,0,0,0,0,4,0,0,6.4,65
 2025-12-13,Vladislav Namestnikov,5781,WPG,WSH,C,2025-26,0,0,0,0,3,0,0,4.8,38
 2025-12-13,Vladislav Gavrikov,4841,NYR,MON,D,2025-26,0,1,0,0,2,0,0,4.8,81
+2025-12-13,Vladimir Tarasenko,6971,MIN,OTT,W,2025-26,0,1,0,0,2,0,0,4.8,64
 2025-12-13,Vincent Trocheck,5327,NYR,MON,W,2025-26,1,0,0,0,0,0,0,8,82
 2025-12-13,Vincent Iorio,4957,,PIT,D,2025-26,0,2,0,0,0,0,0,3.2,20
 2025-12-13,Ville Koivunen,5883,PIT,SJ,W,2025-26,0,1,0,0,0,0,0,1.6,48
@@ -30379,6 +30441,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-11,Will Smith,5316,SJ,TOR,W,2025-26,0,0,0,0,1,0,0,1.6,73
 2025-12-11,Vladislav Namestnikov,5781,WPG,BOS,C,2025-26,0,1,0,0,0,0,0,1.6,39
 2025-12-11,Vladislav Kolyachonok,6812,DAL,MIN,D,2025-26,0,1,0,0,1,0,0,3.2,5
+2025-12-11,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,2,1,0,0,3,0,0,22.4,65
 2025-12-11,Ville Koivunen,5883,PIT,MON,W,2025-26,0,0,0,0,0,0,0,0,49
 2025-12-11,Viktor Arvidsson,5705,BOS,WPG,W,2025-26,1,0,0,0,1,0,0,9.6,79
 2025-12-11,Victor Olofsson,4895,COL,FLA,W,2025-26,0,0,0,0,2,0,0,3.2,68
@@ -31260,6 +31323,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-08,Yakov Trenin,5447,MIN,SEA,W,2025-26,0,0,0,0,4,0,0,6.4,92
 2025-12-08,William Nylander,4737,TOR,TB,W,2025-26,0,0,0,0,0,0,0,0,73
 2025-12-08,Warren Foegele,5923,LA,UTA,W,2025-26,0,1,0,0,1,0,0,3.2,67
+2025-12-08,Vladimir Tarasenko,6971,MIN,SEA,W,2025-26,0,0,1,0,2,0,0,15.2,66
 2025-12-08,Vince Dunn,5347,SEA,MIN,D,2025-26,0,0,0,0,0,0,0,0,85
 2025-12-08,Victor Hedman,5357,TB,TOR,D,2025-26,0,0,0,0,1,0,0,1.6,42
 2025-12-08,Tyson Kozak,5518,BUF,CGY,C,2025-26,0,0,0,0,1,0,0,1.6,49
@@ -31707,6 +31771,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-06,Warren Foegele,5923,LA,CHI,W,2025-26,0,0,1,0,6,0,0,21.6,68
 2025-12-06,Vladislav Namestnikov,5781,WPG,EDM,C,2025-26,0,0,0,0,1,0,0,1.6,41
 2025-12-06,Vladislav Gavrikov,4841,NYR,COL,D,2025-26,0,4,0,0,2,0,0,9.6,84
+2025-12-06,Vladimir Tarasenko,6971,MIN,VAN,W,2025-26,0,0,0,0,2,0,0,3.2,67
 2025-12-06,Vincent Trocheck,5327,NYR,COL,W,2025-26,1,1,0,0,0,0,0,9.6,85
 2025-12-06,Vince Dunn,5347,SEA,DET,D,2025-26,1,2,0,0,5,0,0,19.2,86
 2025-12-06,Viktor Arvidsson,5705,BOS,NJ,W,2025-26,1,1,0,0,3,0,0,14.4,81
@@ -32275,6 +32340,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-04,Will Borgen,4930,NYR,OTT,D,2025-26,0,0,1,0,2,0,0,15.2,83
 2025-12-04,Warren Foegele,5923,LA,CHI,W,2025-26,1,0,0,0,0,0,0,8,69
 2025-12-04,Vladislav Gavrikov,4841,NYR,OTT,D,2025-26,0,0,1,0,1,0,0,13.6,85
+2025-12-04,Vladimir Tarasenko,6971,MIN,CGY,W,2025-26,0,2,0,0,1,0,0,4.8,68
 2025-12-04,Vincent Trocheck,5327,NYR,OTT,W,2025-26,1,1,0,0,2,0,0,12.8,86
 2025-12-04,Vincent Iorio,4957,,WSH,D,2025-26,0,0,0,0,0,0,0,0,21
 2025-12-04,Vince Dunn,5347,SEA,EDM,D,2025-26,0,0,0,0,4,0,0,6.4,87
@@ -32777,6 +32843,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-12-02,Will Borgen,4930,NYR,DAL,D,2025-26,0,0,0,0,2,0,0,3.2,84
 2025-12-02,Vladislav Kolyachonok,6812,DAL,NYR,D,2025-26,0,1,0,0,2,0,0,4.8,9
 2025-12-02,Vladislav Gavrikov,4841,NYR,DAL,D,2025-26,0,1,1,0,1,0,0,15.2,86
+2025-12-02,Vladimir Tarasenko,6971,MIN,EDM,W,2025-26,0,0,0,0,3,0,0,4.8,69
 2025-12-02,Vincent Trocheck,5327,NYR,DAL,W,2025-26,1,1,0,0,2,0,0,12.8,87
 2025-12-02,Viktor Arvidsson,5705,BOS,DET,W,2025-26,0,0,0,0,4,0,0,6.4,83
 2025-12-02,Victor Olofsson,4895,COL,VAN,W,2025-26,0,0,0,0,2,0,0,3.2,73
@@ -33404,6 +33471,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-29,Will Borgen,4930,NYR,TB,D,2025-26,0,2,0,0,0,0,0,3.2,85
 2025-11-29,Vladislav Namestnikov,5781,WPG,NSH,C,2025-26,1,1,0,0,2,0,0,12.8,45
 2025-11-29,Vladislav Gavrikov,4841,NYR,TB,D,2025-26,0,0,0,0,0,0,0,0,87
+2025-11-29,Vladimir Tarasenko,6971,MIN,BUF,W,2025-26,0,0,0,0,2,0,0,3.2,70
 2025-11-29,Vincent Trocheck,5327,NYR,TB,W,2025-26,0,0,0,0,2,0,0,3.2,88
 2025-11-29,Vince Dunn,5347,SEA,EDM,D,2025-26,0,0,0,0,0,0,0,0,88
 2025-11-29,Ville Koivunen,5883,PIT,TOR,W,2025-26,0,0,0,0,0,0,0,0,54
@@ -37919,6 +37987,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-11,Will Smith,5316,SJ,MIN,W,2025-26,0,0,1,1,1,0,0,14.1,88
 2025-11-11,Warren Foegele,5923,LA,MON,W,2025-26,0,2,1,0,1,0,0,16.8,76
 2025-11-11,Vladislav Namestnikov,5781,WPG,VAN,C,2025-26,0,1,0,0,0,0,0,1.6,53
+2025-11-11,Vladimir Tarasenko,6971,MIN,SJ,W,2025-26,0,0,0,0,0,0,0,0,71
 2025-11-11,Vincent Desharnais,5752,SJ,MIN,D,2025-26,0,0,0,0,1,0,0,1.6,55
 2025-11-11,Vince Dunn,5347,SEA,CBJ,D,2025-26,0,0,0,0,2,0,0,3.2,96
 2025-11-11,Viktor Arvidsson,5705,BOS,TOR,W,2025-26,0,0,0,0,4,0,0,6.4,86
@@ -38348,6 +38417,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-09,William Carrier,4934,CAR,TOR,W,2025-26,1,0,0,0,1,0,0,9.6,111
 2025-11-09,Warren Foegele,5923,LA,PIT,W,2025-26,0,0,0,0,1,0,0,1.6,77
 2025-11-09,Vladislav Namestnikov,5781,WPG,ANH,C,2025-26,0,1,0,0,0,0,0,1.6,54
+2025-11-09,Vladimir Tarasenko,6971,MIN,CGY,W,2025-26,0,2,0,0,0,0,0,3.2,72
 2025-11-09,Vince Dunn,5347,SEA,DAL,D,2025-26,1,2,0,0,5,0,0,19.2,97
 2025-11-09,Ville Koivunen,5883,PIT,LA,W,2025-26,1,1,0,0,3,0,0,14.4,58
 2025-11-09,Victor Olofsson,4895,COL,VAN,W,2025-26,1,1,0,0,2,0,0,12.8,83
@@ -39043,6 +39113,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-07,Will Borgen,4930,NYR,DET,D,2025-26,0,1,0,0,0,0,0,1.6,90
 2025-11-07,Vladislav Namestnikov,5781,WPG,SJ,C,2025-26,0,3,0,0,5,0,0,12.8,55
 2025-11-07,Vladislav Gavrikov,4841,NYR,DET,D,2025-26,0,2,0,0,1,0,0,4.8,99
+2025-11-07,Vladimir Tarasenko,6971,MIN,NYI,W,2025-26,0,1,0,0,4,0,0,8,73
 2025-11-07,Vincent Desharnais,5752,SJ,WPG,D,2025-26,0,1,0,0,0,0,0,1.6,57
 2025-11-07,Tyler Toffoli,5355,SJ,WPG,W,2025-26,1,0,0,0,0,0,0,8,100
 2025-11-07,Tyler Bertuzzi,4812,CHI,CGY,W,2025-26,0,0,2,1,3,0,0,29.3,95
@@ -39168,6 +39239,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-06,Yanni Gourde,6822,TB,VGK,C,2025-26,0,0,0,0,3,0,0,4.8,89
 2025-11-06,Yakov Trenin,5447,MIN,CAR,W,2025-26,0,1,0,0,1,0,0,3.2,107
 2025-11-06,Wyatt Johnston,5675,DAL,ANH,C,2025-26,1,1,2,2,3,0,0,39.4,103
+2025-11-06,Vladimir Tarasenko,6971,MIN,CAR,W,2025-26,1,0,0,0,2,0,0,11.2,74
 2025-11-06,Ville Koivunen,5883,PIT,WSH,W,2025-26,0,1,0,0,1,0,0,3.2,60
 2025-11-06,Viktor Arvidsson,5705,BOS,OTT,W,2025-26,0,1,0,0,2,0,0,4.8,88
 2025-11-06,Victor Hedman,5357,TB,VGK,D,2025-26,1,0,0,0,0,0,0,8,45
@@ -39641,6 +39713,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-04,Will Borgen,4930,NYR,CAR,D,2025-26,0,2,0,0,0,0,0,3.2,91
 2025-11-04,Vladislav Namestnikov,5781,WPG,LA,C,2025-26,0,2,0,0,3,0,0,8,56
 2025-11-04,Vladislav Gavrikov,4841,NYR,CAR,D,2025-26,0,0,0,0,0,0,0,0,100
+2025-11-04,Vladimir Tarasenko,6971,MIN,NSH,W,2025-26,1,1,0,0,2,0,0,12.8,75
 2025-11-04,Viktor Arvidsson,5705,BOS,NYI,W,2025-26,0,1,1,0,6,0,0,23.2,89
 2025-11-04,Victor Olofsson,4895,COL,TB,W,2025-26,0,1,2,1,2,0,0,29.3,85
 2025-11-04,Victor Hedman,5357,TB,COL,D,2025-26,1,2,0,0,2,0,0,14.4,46
@@ -40264,6 +40337,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-11-01,Will Borgen,4930,NYR,SEA,D,2025-26,0,2,0,0,0,0,0,3.2,92
 2025-11-01,Vladislav Namestnikov,5781,WPG,PIT,C,2025-26,0,0,1,0,4,0,0,18.4,57
 2025-11-01,Vladislav Gavrikov,4841,NYR,SEA,D,2025-26,0,2,1,0,1,0,0,16.8,101
+2025-11-01,Vladimir Tarasenko,6971,MIN,VAN,W,2025-26,2,0,1,1,2,0,0,31.7,76
 2025-11-01,Vincent Desharnais,5752,SJ,COL,D,2025-26,0,1,0,0,0,0,0,1.6,60
 2025-11-01,Vince Dunn,5347,SEA,NYR,D,2025-26,1,1,0,0,1,0,0,11.2,101
 2025-11-01,Ville Koivunen,5883,PIT,WPG,W,2025-26,0,0,0,0,1,0,0,1.6,62
@@ -40792,6 +40866,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-30,Will Borgen,4930,NYR,EDM,D,2025-26,0,1,0,0,0,0,0,1.6,93
 2025-10-30,Vladislav Namestnikov,5781,WPG,CHI,C,2025-26,0,0,1,1,3,0,0,17.3,58
 2025-10-30,Vladislav Gavrikov,4841,NYR,EDM,D,2025-26,0,2,0,0,3,0,0,8,102
+2025-10-30,Vladimir Tarasenko,6971,MIN,PIT,W,2025-26,0,1,0,0,1,0,0,3.2,77
 2025-10-30,Ville Koivunen,5883,PIT,MIN,W,2025-26,0,1,0,0,1,0,0,3.2,63
 2025-10-30,Viktor Arvidsson,5705,BOS,BUF,W,2025-26,0,0,0,0,2,0,0,3.2,91
 2025-10-30,Victor Hedman,5357,TB,DAL,D,2025-26,0,3,0,0,3,0,0,9.6,48
@@ -41187,6 +41262,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-28,Will Borgen,4930,NYR,VAN,D,2025-26,0,0,0,0,1,0,0,1.6,94
 2025-10-28,Vladislav Namestnikov,5781,WPG,MIN,C,2025-26,0,0,1,0,1,0,0,13.6,59
 2025-10-28,Vladislav Gavrikov,4841,NYR,VAN,D,2025-26,0,0,0,0,1,0,0,1.6,103
+2025-10-28,Vladimir Tarasenko,6971,MIN,WPG,W,2025-26,0,0,0,0,5,0,0,8,78
 2025-10-28,Vincent Desharnais,5752,SJ,LA,D,2025-26,0,0,0,0,0,0,0,0,61
 2025-10-28,Vince Dunn,5347,SEA,MON,D,2025-26,1,0,0,0,2,0,0,11.2,102
 2025-10-28,Ville Koivunen,5883,PIT,PHI,W,2025-26,0,0,0,0,0,0,0,0,64
@@ -41774,6 +41850,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-26,Warren Foegele,5923,LA,CHI,W,2025-26,0,0,0,0,0,0,0,0,78
 2025-10-26,Vladislav Namestnikov,5781,WPG,UTA,C,2025-26,0,0,0,0,1,0,0,1.6,60
 2025-10-26,Vladislav Gavrikov,4841,NYR,CGY,D,2025-26,1,5,0,0,3,0,0,20.8,104
+2025-10-26,Vladimir Tarasenko,6971,MIN,SJ,W,2025-26,0,0,0,0,0,0,0,0,79
 2025-10-26,Vincent Iorio,4957,,MIN,D,2025-26,0,1,0,0,1,0,0,3.2,23
 2025-10-26,Vincent Desharnais,5752,SJ,MIN,D,2025-26,0,5,0,0,2,0,0,11.2,62
 2025-10-26,Victor Olofsson,4895,COL,NJ,W,2025-26,1,1,0,0,2,0,0,12.8,89
@@ -42030,6 +42107,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-25,Wyatt Johnston,5675,DAL,CAR,C,2025-26,1,3,0,0,5,0,0,20.8,109
 2025-10-25,William Karlsson,4825,VGK,FLA,C,2025-26,0,0,0,0,0,0,0,0,55
 2025-10-25,Warren Foegele,5923,LA,NSH,W,2025-26,0,0,0,0,1,0,0,1.6,79
+2025-10-25,Vladimir Tarasenko,6971,MIN,UTA,W,2025-26,0,1,0,0,4,0,0,8,80
 2025-10-25,Vince Dunn,5347,SEA,EDM,D,2025-26,0,2,0,0,3,0,0,8,103
 2025-10-25,Viktor Arvidsson,5705,BOS,COL,W,2025-26,0,3,1,0,3,0,0,21.6,94
 2025-10-25,Victor Olofsson,4895,COL,BOS,W,2025-26,0,0,0,0,1,0,0,1.6,90
@@ -42987,6 +43065,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-22,Zach Metsa,5425,BUF,DET,D,2025-26,0,1,0,0,1,0,0,3.2,66
 2025-10-22,Zach Benson,5358,BUF,DET,W,2025-26,0,1,0,0,0,0,0,1.6,104
 2025-10-22,Yakov Trenin,5447,MIN,NJ,W,2025-26,0,2,0,0,2,0,0,6.4,114
+2025-10-22,Vladimir Tarasenko,6971,MIN,NJ,W,2025-26,0,0,0,0,0,0,0,0,81
 2025-10-22,Tyson Kozak,5518,BUF,DET,C,2025-26,0,2,1,0,1,0,0,16.8,63
 2025-10-22,Tyler Pitlick,6475,MIN,NJ,W,2025-26,0,1,0,0,1,0,0,3.2,44
 2025-10-22,Timo Meier,5326,NJ,MIN,W,2025-26,1,0,0,0,2,0,0,11.2,103
@@ -43427,6 +43506,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-20,Will Borgen,4930,NYR,MIN,D,2025-26,1,1,0,0,0,0,0,9.6,97
 2025-10-20,Vladislav Namestnikov,5781,WPG,CGY,C,2025-26,0,1,0,0,2,0,0,4.8,63
 2025-10-20,Vladislav Gavrikov,4841,NYR,MIN,D,2025-26,0,2,0,0,0,0,0,3.2,106
+2025-10-20,Vladimir Tarasenko,6971,MIN,NYR,W,2025-26,0,1,0,0,0,0,0,1.6,82
 2025-10-20,Vince Dunn,5347,SEA,PHI,D,2025-26,0,1,0,0,3,0,0,6.4,106
 2025-10-20,Tyson Kozak,5518,BUF,MON,C,2025-26,0,0,1,0,2,0,0,15.2,64
 2025-10-20,Tyson Foerster,5360,PHI,SEA,W,2025-26,0,1,1,1,1,0,0,15.7,66
@@ -43732,6 +43812,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-18,Warren Foegele,5923,LA,CAR,W,2025-26,0,0,0,0,3,0,0,4.8,82
 2025-10-18,Vladislav Namestnikov,5781,WPG,NSH,C,2025-26,1,0,1,1,2,0,0,23.7,64
 2025-10-18,Vladislav Gavrikov,4841,NYR,MON,D,2025-26,1,0,0,0,0,0,0,8,107
+2025-10-18,Vladimir Tarasenko,6971,MIN,PHI,W,2025-26,0,0,1,0,1,0,0,13.6,83
 2025-10-18,Vincent Iorio,4957,SJ,PIT,D,2025-26,0,2,0,0,2,0,0,6.4,27
 2025-10-18,Vincent Desharnais,5752,SJ,PIT,D,2025-26,0,2,0,0,1,0,0,4.8,66
 2025-10-18,Vince Dunn,5347,SEA,TOR,D,2025-26,0,0,1,0,2,0,0,15.2,107
@@ -44151,6 +44232,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-17,William Karlsson,4825,VGK,BOS,C,2025-26,0,2,2,1,3,0,1,34.5,58
 2025-10-17,William Eklund,5839,SJ,UTA,W,2025-26,0,1,0,0,2,0,0,4.8,79
 2025-10-17,Will Smith,5316,SJ,UTA,W,2025-26,1,1,0,0,0,0,0,9.6,101
+2025-10-17,Vladimir Tarasenko,6971,MIN,WSH,W,2025-26,0,1,0,0,1,0,0,3.2,84
 2025-10-17,Vincent Iorio,4957,SJ,UTA,D,2025-26,0,1,0,0,0,0,0,1.6,28
 2025-10-17,Vincent Desharnais,5752,SJ,UTA,D,2025-26,1,2,0,0,1,0,0,12.8,67
 2025-10-17,Victor Mancini,4962,,DAL,D,2025-26,0,1,0,0,1,0,0,3.2,31
@@ -44794,6 +44876,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-14,Will Cuylle,4839,NYR,EDM,W,2025-26,0,0,0,0,2,0,0,3.2,109
 2025-10-14,Will Borgen,4930,NYR,EDM,D,2025-26,0,1,0,0,0,0,0,1.6,100
 2025-10-14,Vladislav Gavrikov,4841,NYR,EDM,D,2025-26,0,2,0,0,1,0,0,4.8,109
+2025-10-14,Vladimir Tarasenko,6971,MIN,DAL,W,2025-26,1,0,0,0,1,0,0,9.6,85
 2025-10-14,Vince Dunn,5347,SEA,MON,D,2025-26,1,1,0,0,2,0,0,12.8,109
 2025-10-14,Victor Hedman,5357,TB,WSH,D,2025-26,1,4,0,0,0,0,0,14.4,55
 2025-10-14,Vasily Podkolzin,4827,EDM,NYR,W,2025-26,0,3,0,0,0,0,0,4.8,120
@@ -45051,6 +45134,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-13,William Nylander,4737,TOR,DET,W,2025-26,0,1,0,0,2,0,0,4.8,95
 2025-10-13,Warren Foegele,5923,LA,MIN,W,2025-26,0,0,0,0,2,0,0,3.2,84
 2025-10-13,Vladislav Namestnikov,5781,WPG,NYI,C,2025-26,0,0,0,0,0,0,0,0,66
+2025-10-13,Vladimir Tarasenko,6971,MIN,LA,W,2025-26,2,0,0,0,1,0,0,17.6,86
 2025-10-13,Viktor Arvidsson,5705,BOS,TB,W,2025-26,1,0,0,0,4,0,0,14.4,100
 2025-10-13,Victor Olofsson,4895,COL,BUF,W,2025-26,0,0,0,0,4,0,0,6.4,95
 2025-10-13,Victor Mancini,4962,,STL,D,2025-26,0,1,0,0,1,0,0,3.2,32
@@ -45434,6 +45518,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-11,Warren Foegele,5923,LA,WPG,W,2025-26,0,1,0,0,1,0,0,3.2,85
 2025-10-11,Vladislav Namestnikov,5781,WPG,LA,C,2025-26,0,2,0,0,0,0,0,3.2,67
 2025-10-11,Vladislav Gavrikov,4841,NYR,PIT,D,2025-26,0,3,0,0,1,0,0,6.4,111
+2025-10-11,Vladimir Tarasenko,6971,MIN,CBJ,W,2025-26,1,1,0,0,5,0,0,17.6,87
 2025-10-11,Vince Dunn,5347,SEA,VGK,D,2025-26,2,1,0,0,2,0,0,20.8,110
 2025-10-11,Viktor Arvidsson,5705,BOS,BUF,W,2025-26,0,0,0,0,2,0,0,3.2,101
 2025-10-11,Victor Olofsson,4895,COL,DAL,W,2025-26,1,1,0,0,2,0,0,12.8,96
@@ -45963,6 +46048,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Assists,Blocked Shots,Goals,PP Goals,Shots,SH
 2025-10-09,Will Borgen,4930,NYR,BUF,D,2025-26,1,1,0,0,1,0,0,11.2,103
 2025-10-09,Vladislav Namestnikov,5781,WPG,DAL,C,2025-26,0,0,0,0,0,0,0,0,68
 2025-10-09,Vladislav Gavrikov,4841,NYR,BUF,D,2025-26,0,0,0,0,2,0,0,3.2,112
+2025-10-09,Vladimir Tarasenko,6971,MIN,STL,W,2025-26,0,0,0,0,1,0,0,1.6,88
 2025-10-09,Vincent Trocheck,5327,NYR,BUF,W,2025-26,1,2,0,0,1,0,0,12.8,99
 2025-10-09,Vince Dunn,5347,SEA,ANH,D,2025-26,0,0,1,0,4,0,0,18.4,111
 2025-10-09,Ville Koivunen,5883,PIT,NYI,W,2025-26,0,0,0,0,1,0,0,1.6,66
