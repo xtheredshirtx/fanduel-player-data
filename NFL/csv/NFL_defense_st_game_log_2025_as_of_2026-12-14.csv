@@ -19,14 +19,14 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-01-04,Jacksonville Jaguars,2436,JAX,TEN,D,2025,1,1,0,2,0,0,7,19,13
 2026-01-04,Indianapolis Colts,2947,IND,HOU,D,2025,0,0,0,0,0,0,38,-4,14
 2026-01-04,Houston Texans,2520,HOU,IND,D,2025,1,1,2,1,0,0,30,12,14
-2026-01-04,Green Bay Packers,2563,GB,MIN,D,2025,2,0,1,0,0,0,16,5,13
+2026-01-04,Green Bay Packers,2563,GB,MIN,D,2025,2,0,1,0,0,0,16,5,14
 2026-01-04,Detroit Lions,2471,DET,CHI,D,2025,1,1,0,0,0,0,16,4,14
 2026-01-04,Denver Broncos,4479,DEN,LAC,D,2025,4,1,1,2,0,0,3,27,14
 2026-01-04,Dallas Cowboys,4629,DAL,NYG,D,2025,4,0,1,0,0,0,34,5,14
 2026-01-04,Cleveland Browns,2943,CLE,CIN,D,2025,2,1,1,3,0,0,18,25,14
 2026-01-04,Cincinnati Bengals,2942,CIN,CLE,D,2025,6,0,1,0,0,0,20,9,14
 2026-01-04,Chicago Bears,2462,CHI,DET,D,2025,3,1,0,0,0,0,19,6,14
-2026-01-04,Buffalo Bills,2595,BUF,NYJ,D,2025,1,0,0,0,0,0,8,5,13
+2026-01-04,Buffalo Bills,2595,BUF,NYJ,D,2025,1,0,0,0,0,0,8,5,14
 2026-01-04,Atlanta Falcons,2941,ATL,NO,D,2025,4,1,1,0,0,0,17,9,14
 2026-01-04,Arizona Cardinals,2951,ARI,LAR,D,2025,1,0,0,0,0,0,37,-3,14
 2026-01-03,Tampa Bay Buccaneers,2939,TB,CAR,D,2025,0,1,2,0,0,0,14,7,14
@@ -48,11 +48,11 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-12-28,Las Vegas Raiders,2940,LV,NYG,D,2025,2,0,0,0,0,0,34,1,15
 2025-12-28,Jacksonville Jaguars,2436,JAX,IND,D,2025,2,2,0,0,0,0,17,7,14
 2025-12-28,Indianapolis Colts,2947,IND,JAX,D,2025,2,1,1,0,0,0,23,6,15
-2025-12-28,Green Bay Packers,2563,GB,BAL,D,2025,1,0,0,0,0,0,41,-3,14
+2025-12-28,Green Bay Packers,2563,GB,BAL,D,2025,1,0,0,0,0,0,41,-3,15
 2025-12-28,Cleveland Browns,2943,CLE,PIT,D,2025,2,0,0,0,0,0,6,9,15
 2025-12-28,Cincinnati Bengals,2942,CIN,ARI,D,2025,4,0,0,0,0,0,14,5,15
 2025-12-28,Carolina Panthers,2945,CAR,SEA,D,2025,3,1,1,0,0,0,27,7,15
-2025-12-28,Buffalo Bills,2595,BUF,PHI,D,2025,1,0,0,0,0,0,13,5,14
+2025-12-28,Buffalo Bills,2595,BUF,PHI,D,2025,1,0,0,0,0,0,13,5,15
 2025-12-28,Baltimore Ravens,2541,BAL,GB,D,2025,2,1,1,0,0,0,24,6,15
 2025-12-28,Arizona Cardinals,2951,ARI,CIN,D,2025,3,0,0,0,0,0,37,-1,15
 2025-12-27,Los Angeles Chargers,2486,LAC,HOU,D,2025,0,2,0,0,0,0,20,5,15
@@ -80,7 +80,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-12-21,Kansas City Chiefs,4481,KC,TEN,D,2025,2,0,0,0,0,0,26,2,16
 2025-12-21,Jacksonville Jaguars,2436,JAX,DEN,D,2025,1,1,1,0,0,0,20,6,15
 2025-12-21,Houston Texans,2520,HOU,LV,D,2025,3,1,0,2,0,0,21,17,16
-2025-12-21,Green Bay Packers,2563,GB,CHI,D,2025,0,0,0,0,0,0,22,0,15
+2025-12-21,Green Bay Packers,2563,GB,CHI,D,2025,0,0,0,0,0,0,22,0,16
 2025-12-21,Detroit Lions,2471,DET,PIT,D,2025,2,0,1,0,0,0,29,3,16
 2025-12-21,Denver Broncos,4479,DEN,JAX,D,2025,5,0,0,0,0,0,34,4,16
 2025-12-21,Dallas Cowboys,4629,DAL,LAC,D,2025,0,0,0,0,0,0,34,-1,16
@@ -88,7 +88,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-12-21,Cincinnati Bengals,2942,CIN,MIA,D,2025,0,2,1,0,0,0,21,6,16
 2025-12-21,Chicago Bears,2462,CHI,GB,D,2025,2,0,1,0,0,0,16,5,16
 2025-12-21,Carolina Panthers,2945,CAR,TB,D,2025,2,1,0,0,0,0,20,5,16
-2025-12-21,Buffalo Bills,2595,BUF,CLE,D,2025,3,2,0,0,0,0,20,8,15
+2025-12-21,Buffalo Bills,2595,BUF,CLE,D,2025,3,2,0,0,0,0,20,8,16
 2025-12-21,Atlanta Falcons,2941,ATL,ARI,D,2025,2,1,0,0,0,0,19,5,16
 2025-12-21,Arizona Cardinals,2951,ARI,ATL,D,2025,1,1,1,0,0,0,26,5,16
 2025-12-20,Washington Commanders,2949,WSH,PHI,D,2025,2,0,1,0,0,0,29,3,16
@@ -115,14 +115,14 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-12-14,Jacksonville Jaguars,2436,JAX,NYJ,D,2025,3,3,0,0,0,0,20,10,16
 2025-12-14,Indianapolis Colts,2947,IND,SEA,D,2025,1,0,0,0,0,0,18,2,17
 2025-12-14,Houston Texans,2520,HOU,ARI,D,2025,2,1,1,0,0,0,20,7,17
-2025-12-14,Green Bay Packers,2563,GB,DEN,D,2025,0,0,1,0,0,0,34,1,16
+2025-12-14,Green Bay Packers,2563,GB,DEN,D,2025,0,0,1,0,0,0,34,1,17
 2025-12-14,Detroit Lions,2471,DET,LAR,D,2025,2,1,0,0,0,0,41,0,17
 2025-12-14,Denver Broncos,4479,DEN,GB,D,2025,3,2,0,0,0,0,26,7,17
 2025-12-14,Cleveland Browns,2943,CLE,CHI,D,2025,3,0,0,0,0,0,31,2,17
 2025-12-14,Cincinnati Bengals,2942,CIN,BAL,D,2025,4,1,0,0,0,0,24,6,17
 2025-12-14,Chicago Bears,2462,CHI,CLE,D,2025,5,3,0,0,0,0,3,18,17
 2025-12-14,Carolina Panthers,2945,CAR,NO,D,2025,5,0,0,0,0,0,20,6,17
-2025-12-14,Buffalo Bills,2595,BUF,NE,D,2025,3,1,0,0,0,0,31,4,16
+2025-12-14,Buffalo Bills,2595,BUF,NE,D,2025,3,1,0,0,0,0,31,4,17
 2025-12-14,Baltimore Ravens,2541,BAL,CIN,D,2025,3,2,0,2,0,0,0,29,17
 2025-12-14,Arizona Cardinals,2951,ARI,HOU,D,2025,1,0,0,0,0,0,40,-3,17
 2025-12-12,Tampa Bay Buccaneers,2939,TB,ATL,D,2025,1,0,1,0,0,0,29,2,17
@@ -144,12 +144,12 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-12-07,Las Vegas Raiders,2940,LV,DEN,D,2025,3,0,0,0,0,0,24,3,18
 2025-12-07,Jacksonville Jaguars,2436,JAX,IND,D,2025,1,2,1,0,1,0,19,10,17
 2025-12-07,Indianapolis Colts,2947,IND,JAX,D,2025,0,0,1,0,0,0,36,-2,18
-2025-12-07,Green Bay Packers,2563,GB,CHI,D,2025,1,1,0,0,0,0,21,3,17
+2025-12-07,Green Bay Packers,2563,GB,CHI,D,2025,1,1,0,0,0,0,21,3,18
 2025-12-07,Denver Broncos,4479,DEN,LV,D,2025,4,0,0,1,0,0,17,11,18
 2025-12-07,Cleveland Browns,2943,CLE,TEN,D,2025,1,1,0,0,0,0,31,2,18
 2025-12-07,Cincinnati Bengals,2942,CIN,BUF,D,2025,3,0,1,0,0,0,39,1,18
 2025-12-07,Chicago Bears,2462,CHI,GB,D,2025,1,1,0,0,0,0,28,2,18
-2025-12-07,Buffalo Bills,2595,BUF,CIN,D,2025,1,2,0,2,0,0,34,16,17
+2025-12-07,Buffalo Bills,2595,BUF,CIN,D,2025,1,2,0,2,0,0,34,16,18
 2025-12-07,Baltimore Ravens,2541,BAL,PIT,D,2025,0,0,0,0,0,0,27,0,18
 2025-12-07,Atlanta Falcons,2941,ATL,SEA,D,2025,2,1,0,0,0,0,37,0,18
 2025-12-07,Arizona Cardinals,2951,ARI,LAR,D,2025,0,0,0,0,0,0,45,-4,18
@@ -176,7 +176,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-30,Houston Texans,2520,HOU,IND,D,2025,1,0,0,0,0,0,16,2,19
 2025-11-30,Cleveland Browns,2943,CLE,SF,D,2025,1,0,0,0,0,0,26,1,19
 2025-11-30,Carolina Panthers,2945,CAR,LAR,D,2025,2,2,1,2,0,0,28,19,18
-2025-11-30,Buffalo Bills,2595,BUF,PIT,D,2025,1,1,1,1,0,0,7,15,18
+2025-11-30,Buffalo Bills,2595,BUF,PIT,D,2025,1,1,1,1,0,0,7,15,19
 2025-11-30,Atlanta Falcons,2941,ATL,NYJ,D,2025,2,0,0,0,0,0,27,2,19
 2025-11-30,Arizona Cardinals,2951,ARI,TB,D,2025,2,0,0,0,0,0,20,3,19
 2025-11-28,Philadelphia Eagles,2501,PHI,CHI,D,2025,2,1,0,0,0,0,24,4,19
@@ -184,7 +184,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-28,Chicago Bears,2462,CHI,PHI,D,2025,0,1,1,0,0,0,15,5,19
 2025-11-28,Baltimore Ravens,2541,BAL,CIN,D,2025,1,0,1,0,0,0,32,2,19
 2025-11-27,Kansas City Chiefs,4481,KC,DAL,D,2025,0,1,0,0,0,0,31,1,19
-2025-11-27,Green Bay Packers,2563,GB,DET,D,2025,3,0,0,0,0,0,24,3,18
+2025-11-27,Green Bay Packers,2563,GB,DET,D,2025,3,0,0,0,0,0,24,3,19
 2025-11-27,Detroit Lions,2471,DET,GB,D,2025,0,0,0,0,0,0,31,-1,19
 2025-11-27,Dallas Cowboys,4629,DAL,KC,D,2025,3,0,0,0,0,0,28,2,19
 2025-11-25,San Francisco 49ers,2967,SF,CAR,D,2025,1,2,0,0,0,0,9,9,19
@@ -204,7 +204,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-23,Kansas City Chiefs,4481,KC,IND,D,2025,0,0,0,0,0,0,20,1,20
 2025-11-23,Jacksonville Jaguars,2436,JAX,ARI,D,2025,6,0,0,0,0,0,24,6,19
 2025-11-23,Indianapolis Colts,2947,IND,KC,D,2025,4,1,1,0,0,0,23,8,20
-2025-11-23,Green Bay Packers,2563,GB,MIN,D,2025,5,2,1,0,0,0,6,18,19
+2025-11-23,Green Bay Packers,2563,GB,MIN,D,2025,5,2,1,0,0,0,6,18,20
 2025-11-23,Detroit Lions,2471,DET,NYG,D,2025,1,1,0,0,0,0,27,3,20
 2025-11-23,Dallas Cowboys,4629,DAL,PHI,D,2025,1,0,2,0,0,0,21,5,20
 2025-11-23,Cleveland Browns,2943,CLE,LV,D,2025,10,0,1,0,0,0,10,16,20
@@ -214,7 +214,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-23,Atlanta Falcons,2941,ATL,NO,D,2025,5,1,1,0,0,0,10,13,20
 2025-11-23,Arizona Cardinals,2951,ARI,JAX,D,2025,3,3,1,1,0,0,27,17,20
 2025-11-21,Houston Texans,2520,HOU,BUF,D,2025,8,2,1,0,0,0,19,15,20
-2025-11-21,Buffalo Bills,2595,BUF,HOU,D,2025,0,0,0,1,0,0,23,6,19
+2025-11-21,Buffalo Bills,2595,BUF,HOU,D,2025,0,0,0,1,0,0,23,6,20
 2025-11-18,Las Vegas Raiders,2940,LV,DAL,D,2025,1,0,1,0,0,0,33,2,21
 2025-11-18,Dallas Cowboys,4629,DAL,LV,D,2025,4,1,0,0,1,0,16,9,21
 2025-11-17,Philadelphia Eagles,2501,PHI,DET,D,2025,2,1,0,0,0,0,9,8,21
@@ -233,20 +233,20 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-16,Kansas City Chiefs,4481,KC,DEN,D,2025,2,0,0,0,0,0,22,2,21
 2025-11-16,Jacksonville Jaguars,2436,JAX,LAC,D,2025,3,1,0,0,0,0,6,12,20
 2025-11-16,Houston Texans,2520,HOU,TEN,D,2025,3,0,1,0,0,0,13,9,21
-2025-11-16,Green Bay Packers,2563,GB,NYG,D,2025,2,1,1,0,0,0,20,7,20
+2025-11-16,Green Bay Packers,2563,GB,NYG,D,2025,2,1,1,0,0,0,20,7,21
 2025-11-16,Denver Broncos,4479,DEN,KC,D,2025,3,1,0,0,0,0,19,6,20
 2025-11-16,Cleveland Browns,2943,CLE,BAL,D,2025,5,2,1,2,0,0,23,23,21
 2025-11-16,Cincinnati Bengals,2942,CIN,PIT,D,2025,1,0,0,0,0,0,34,0,21
 2025-11-16,Chicago Bears,2462,CHI,MIN,D,2025,0,2,0,0,0,0,17,5,21
 2025-11-16,Carolina Panthers,2945,CAR,ATL,D,2025,0,0,1,0,0,0,27,2,20
-2025-11-16,Buffalo Bills,2595,BUF,TB,D,2025,1,1,1,0,0,0,32,4,20
+2025-11-16,Buffalo Bills,2595,BUF,TB,D,2025,1,1,1,0,0,0,32,4,21
 2025-11-16,Baltimore Ravens,2541,BAL,CLE,D,2025,3,1,0,0,0,0,16,6,21
 2025-11-16,Atlanta Falcons,2941,ATL,CAR,D,2025,5,0,0,0,0,0,30,4,21
 2025-11-16,Arizona Cardinals,2951,ARI,SF,D,2025,1,0,0,0,0,0,41,-3,21
 2025-11-14,New York Jets,2944,NYJ,NE,D,2025,1,0,0,0,0,0,27,1,21
 2025-11-14,New England Patriots,1527,NE,NYJ,D,2025,2,0,1,0,0,0,14,5,20
 2025-11-11,Philadelphia Eagles,2501,PHI,GB,D,2025,3,0,2,0,0,0,7,11,22
-2025-11-11,Green Bay Packers,2563,GB,PHI,D,2025,0,0,1,0,0,0,10,6,21
+2025-11-11,Green Bay Packers,2563,GB,PHI,D,2025,0,0,1,0,0,0,10,6,22
 2025-11-10,Pittsburgh Steelers,2446,PIT,LAC,D,2025,5,0,0,0,0,0,25,5,21
 2025-11-10,Los Angeles Chargers,2486,LAC,PIT,D,2025,3,2,1,0,1,0,10,15,21
 2025-11-09,Washington Commanders,2949,WSH,DET,D,2025,0,0,0,0,0,0,44,-4,21
@@ -267,7 +267,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-09,Cleveland Browns,2943,CLE,NYJ,D,2025,3,1,0,0,0,0,27,5,22
 2025-11-09,Chicago Bears,2462,CHI,NYG,D,2025,4,0,1,0,0,0,20,7,22
 2025-11-09,Carolina Panthers,2945,CAR,NO,D,2025,2,0,1,0,0,0,17,5,21
-2025-11-09,Buffalo Bills,2595,BUF,MIA,D,2025,0,2,0,0,0,0,30,3,21
+2025-11-09,Buffalo Bills,2595,BUF,MIA,D,2025,0,2,0,0,0,0,30,3,22
 2025-11-09,Baltimore Ravens,2541,BAL,MIN,D,2025,1,2,1,0,0,0,19,8,22
 2025-11-09,Atlanta Falcons,2941,ATL,IND,D,2025,7,1,1,0,0,0,31,10,22
 2025-11-09,Arizona Cardinals,2951,ARI,SEA,D,2025,1,1,2,0,0,0,44,3,22
@@ -291,20 +291,20 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-11-02,Jacksonville Jaguars,2436,JAX,LV,D,2025,2,1,0,0,0,0,29,3,22
 2025-11-02,Indianapolis Colts,2947,IND,PIT,D,2025,3,0,1,0,0,0,27,5,22
 2025-11-02,Houston Texans,2520,HOU,DEN,D,2025,1,1,1,0,0,0,18,6,23
-2025-11-02,Green Bay Packers,2563,GB,CAR,D,2025,1,1,0,0,0,0,16,4,22
+2025-11-02,Green Bay Packers,2563,GB,CAR,D,2025,1,1,0,0,0,0,16,4,23
 2025-11-02,Detroit Lions,2471,DET,MIN,D,2025,5,1,0,0,0,0,27,7,23
 2025-11-02,Denver Broncos,4479,DEN,HOU,D,2025,4,0,0,0,0,0,15,5,22
 2025-11-02,Cincinnati Bengals,2942,CIN,CHI,D,2025,2,0,0,1,0,0,47,4,22
 2025-11-02,Chicago Bears,2462,CHI,CIN,D,2025,3,2,1,0,0,0,42,5,23
 2025-11-02,Carolina Panthers,2945,CAR,GB,D,2025,1,1,1,0,0,0,13,9,22
-2025-11-02,Buffalo Bills,2595,BUF,KC,D,2025,3,1,0,0,0,0,21,5,22
+2025-11-02,Buffalo Bills,2595,BUF,KC,D,2025,3,1,0,0,0,0,21,5,23
 2025-11-02,Atlanta Falcons,2941,ATL,NE,D,2025,6,1,1,0,0,0,24,10,23
 2025-10-31,Miami Dolphins,2950,MIA,BAL,D,2025,2,0,0,0,0,0,28,1,22
 2025-10-31,Baltimore Ravens,2541,BAL,MIA,D,2025,2,1,2,0,0,0,6,15,23
 2025-10-28,Washington Commanders,2949,WSH,KC,D,2025,3,2,0,0,0,0,28,6,23
 2025-10-28,Kansas City Chiefs,4481,KC,WSH,D,2025,2,2,0,0,0,0,7,10,23
 2025-10-27,Pittsburgh Steelers,2446,PIT,GB,D,2025,0,0,0,0,0,0,35,-4,23
-2025-10-27,Green Bay Packers,2563,GB,PIT,D,2025,3,0,1,0,0,0,25,5,23
+2025-10-27,Green Bay Packers,2563,GB,PIT,D,2025,3,0,1,0,0,0,25,5,24
 2025-10-26,Tennessee Titans,2946,TEN,IND,D,2025,3,0,0,0,0,0,38,-1,23
 2025-10-26,Tampa Bay Buccaneers,2939,TB,NO,D,2025,5,2,2,2,0,0,3,32,23
 2025-10-26,San Francisco 49ers,2967,SF,HOU,D,2025,0,1,0,0,0,0,26,2,23
@@ -322,7 +322,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-10-26,Cincinnati Bengals,2942,CIN,NYJ,D,2025,0,0,0,0,0,0,39,-4,23
 2025-10-26,Chicago Bears,2462,CHI,BAL,D,2025,2,0,0,0,0,0,30,1,24
 2025-10-26,Carolina Panthers,2945,CAR,BUF,D,2025,2,0,0,0,0,0,40,-2,23
-2025-10-26,Buffalo Bills,2595,BUF,CAR,D,2025,7,1,2,0,0,0,9,17,23
+2025-10-26,Buffalo Bills,2595,BUF,CAR,D,2025,7,1,2,0,0,0,9,17,24
 2025-10-26,Baltimore Ravens,2541,BAL,CHI,D,2025,1,1,0,0,0,0,16,4,24
 2025-10-26,Atlanta Falcons,2941,ATL,MIA,D,2025,1,0,0,0,0,0,34,0,24
 2025-10-24,Minnesota Vikings,2707,MIN,LAC,D,2025,2,1,0,0,0,0,37,0,24
@@ -348,7 +348,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-10-19,Kansas City Chiefs,4481,KC,LV,D,2025,1,0,1,0,0,0,0,13,24
 2025-10-19,Jacksonville Jaguars,2436,JAX,LAR,D,2025,0,0,0,0,0,0,35,-4,23
 2025-10-19,Indianapolis Colts,2947,IND,LAC,D,2025,3,2,0,0,0,0,24,7,24
-2025-10-19,Green Bay Packers,2563,GB,ARI,D,2025,6,0,1,0,0,0,23,8,24
+2025-10-19,Green Bay Packers,2563,GB,ARI,D,2025,6,0,1,0,0,0,23,8,25
 2025-10-19,Denver Broncos,4479,DEN,NYG,D,2025,4,1,0,0,0,0,32,5,24
 2025-10-19,Dallas Cowboys,4629,DAL,WSH,D,2025,4,1,1,2,0,0,22,20,24
 2025-10-19,Cleveland Browns,2943,CLE,MIA,D,2025,4,3,1,2,0,0,6,31,24
@@ -361,7 +361,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-10-14,Chicago Bears,2462,CHI,WSH,D,2025,3,1,2,0,0,0,24,9,26
 2025-10-13,Kansas City Chiefs,4481,KC,DET,D,2025,1,0,0,0,0,0,17,2,25
 2025-10-13,Detroit Lions,2471,DET,KC,D,2025,3,0,0,0,0,0,30,2,25
-2025-10-13,Buffalo Bills,2595,BUF,ATL,D,2025,2,0,0,0,0,0,24,2,24
+2025-10-13,Buffalo Bills,2595,BUF,ATL,D,2025,2,0,0,0,0,0,24,2,25
 2025-10-13,Atlanta Falcons,2941,ATL,BUF,D,2025,4,2,0,0,0,0,14,9,26
 2025-10-12,Tennessee Titans,2946,TEN,LV,D,2025,2,1,0,0,0,0,20,5,25
 2025-10-12,Tampa Bay Buccaneers,2939,TB,SF,D,2025,6,2,0,0,0,0,19,11,25
@@ -377,7 +377,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-10-12,Las Vegas Raiders,2940,LV,TEN,D,2025,5,1,2,0,0,0,10,15,25
 2025-10-12,Jacksonville Jaguars,2436,JAX,SEA,D,2025,1,0,0,0,0,0,20,2,24
 2025-10-12,Indianapolis Colts,2947,IND,ARI,D,2025,2,1,0,0,0,0,27,4,25
-2025-10-12,Green Bay Packers,2563,GB,CIN,D,2025,1,0,0,0,0,0,18,2,25
+2025-10-12,Green Bay Packers,2563,GB,CIN,D,2025,1,0,0,0,0,0,18,2,26
 2025-10-12,Denver Broncos,4479,DEN,NYJ,D,2025,9,0,0,0,0,0,11,13,25
 2025-10-12,Dallas Cowboys,4629,DAL,CAR,D,2025,1,1,0,0,0,0,30,2,25
 2025-10-12,Cleveland Browns,2943,CLE,PIT,D,2025,0,0,0,0,0,0,23,0,25
@@ -390,7 +390,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-10-07,Kansas City Chiefs,4481,KC,JAX,D,2025,3,1,1,0,0,0,31,6,26
 2025-10-07,Jacksonville Jaguars,2436,JAX,KC,D,2025,0,1,0,2,0,0,28,13,25
 2025-10-06,New England Patriots,1527,NE,BUF,D,2025,1,1,2,0,0,0,20,8,26
-2025-10-06,Buffalo Bills,2595,BUF,NE,D,2025,4,0,1,0,0,0,23,6,25
+2025-10-06,Buffalo Bills,2595,BUF,NE,D,2025,4,0,1,0,0,0,23,6,26
 2025-10-05,Washington Commanders,2949,WSH,LAC,D,2025,5,1,1,0,0,0,10,13,26
 2025-10-05,Tennessee Titans,2946,TEN,ARI,D,2025,3,0,3,1,0,0,21,15,26
 2025-10-05,Tampa Bay Buccaneers,2939,TB,SEA,D,2025,0,1,1,0,0,0,35,0,26
@@ -419,7 +419,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-30,Cincinnati Bengals,2942,CIN,DEN,D,2025,0,1,0,0,0,0,28,1,27
 2025-09-29,New York Jets,2944,NYJ,MIA,D,2025,0,0,0,0,0,0,27,0,27
 2025-09-29,Miami Dolphins,2950,MIA,NYJ,D,2025,2,0,3,0,0,0,21,8,27
-2025-09-29,Green Bay Packers,2563,GB,DAL,D,2025,1,0,0,0,0,0,40,-3,26
+2025-09-29,Green Bay Packers,2563,GB,DAL,D,2025,1,0,0,0,0,0,40,-3,27
 2025-09-29,Dallas Cowboys,4629,DAL,GB,D,2025,1,0,1,0,0,0,40,-1,27
 2025-09-28,Washington Commanders,2949,WSH,ATL,D,2025,1,1,0,0,0,0,34,2,27
 2025-09-28,Tennessee Titans,2946,TEN,HOU,D,2025,2,0,0,0,0,0,26,2,27
@@ -442,7 +442,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-28,Cleveland Browns,2943,CLE,DET,D,2025,0,1,0,0,0,0,34,1,27
 2025-09-28,Chicago Bears,2462,CHI,LV,D,2025,0,3,1,0,0,0,24,8,27
 2025-09-28,Carolina Panthers,2945,CAR,NE,D,2025,1,0,0,0,0,0,42,-3,27
-2025-09-28,Buffalo Bills,2595,BUF,NO,D,2025,3,1,0,0,0,0,19,6,26
+2025-09-28,Buffalo Bills,2595,BUF,NO,D,2025,3,1,0,0,0,0,19,6,27
 2025-09-28,Baltimore Ravens,2541,BAL,KC,D,2025,1,0,0,0,0,0,37,-3,27
 2025-09-28,Atlanta Falcons,2941,ATL,WSH,D,2025,2,1,0,0,0,0,27,4,27
 2025-09-26,Seattle Seahawks,1526,SEA,ARI,D,2025,6,2,0,0,0,0,20,11,27
@@ -468,7 +468,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-21,Jacksonville Jaguars,2436,JAX,HOU,D,2025,2,2,1,0,0,0,10,12,27
 2025-09-21,Indianapolis Colts,2947,IND,TEN,D,2025,4,1,0,2,0,0,20,19,28
 2025-09-21,Houston Texans,2520,HOU,JAX,D,2025,2,1,0,0,0,0,17,5,28
-2025-09-21,Green Bay Packers,2563,GB,CLE,D,2025,2,1,0,0,0,0,13,8,27
+2025-09-21,Green Bay Packers,2563,GB,CLE,D,2025,2,1,0,0,0,0,13,8,28
 2025-09-21,Denver Broncos,4479,DEN,LAC,D,2025,5,1,1,0,0,0,23,9,28
 2025-09-21,Dallas Cowboys,4629,DAL,CHI,D,2025,0,0,0,0,0,0,31,-1,28
 2025-09-21,Cleveland Browns,2943,CLE,GB,D,2025,5,1,0,0,0,0,10,11,28
@@ -478,7 +478,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-21,Atlanta Falcons,2941,ATL,CAR,D,2025,1,0,1,0,0,0,30,2,28
 2025-09-21,Arizona Cardinals,2951,ARI,SF,D,2025,1,1,0,0,0,0,16,4,28
 2025-09-19,Miami Dolphins,2950,MIA,BUF,D,2025,2,0,0,0,0,0,31,1,28
-2025-09-19,Buffalo Bills,2595,BUF,MIA,D,2025,0,1,0,0,0,0,21,2,27
+2025-09-19,Buffalo Bills,2595,BUF,MIA,D,2025,0,1,0,0,0,0,21,2,28
 2025-09-16,Los Angeles Chargers,2486,LAC,LV,D,2025,3,3,0,0,0,0,9,13,29
 2025-09-16,Las Vegas Raiders,2940,LV,LAC,D,2025,2,0,1,0,0,0,20,5,29
 2025-09-15,Tampa Bay Buccaneers,2939,TB,HOU,D,2025,3,0,0,0,0,0,19,4,29
@@ -506,14 +506,14 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-14,Cincinnati Bengals,2942,CIN,JAX,D,2025,1,2,0,0,0,0,27,5,29
 2025-09-14,Chicago Bears,2462,CHI,DET,D,2025,0,0,0,0,0,0,52,-4,29
 2025-09-14,Carolina Panthers,2945,CAR,ARI,D,2025,1,1,0,0,0,0,27,3,29
-2025-09-14,Buffalo Bills,2595,BUF,NYJ,D,2025,4,0,1,0,0,0,10,10,28
+2025-09-14,Buffalo Bills,2595,BUF,NYJ,D,2025,4,0,1,0,0,0,10,10,29
 2025-09-14,Baltimore Ravens,2541,BAL,CLE,D,2025,2,1,1,1,0,0,17,13,29
 2025-09-14,Arizona Cardinals,2951,ARI,CAR,D,2025,3,1,1,1,0,0,22,13,29
 2025-09-12,Washington Commanders,2949,WSH,GB,D,2025,2,0,0,0,0,0,27,2,29
-2025-09-12,Green Bay Packers,2563,GB,WSH,D,2025,4,0,0,0,0,0,18,5,28
+2025-09-12,Green Bay Packers,2563,GB,WSH,D,2025,4,0,0,0,0,0,18,5,29
 2025-09-09,Minnesota Vikings,2707,MIN,CHI,D,2025,2,0,1,0,0,0,24,4,30
 2025-09-09,Chicago Bears,2462,CHI,MIN,D,2025,3,1,0,2,0,0,27,17,30
-2025-09-08,Buffalo Bills,2595,BUF,BAL,D,2025,2,0,1,0,0,0,40,0,29
+2025-09-08,Buffalo Bills,2595,BUF,BAL,D,2025,2,0,1,0,0,0,40,0,30
 2025-09-08,Baltimore Ravens,2541,BAL,BUF,D,2025,1,0,0,0,0,0,41,-3,30
 2025-09-07,Washington Commanders,2949,WSH,NYG,D,2025,2,0,0,0,0,0,6,9,30
 2025-09-07,Tennessee Titans,2946,TEN,DEN,D,2025,1,2,2,0,0,0,20,10,30
@@ -531,7 +531,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2025-09-07,Jacksonville Jaguars,2436,JAX,CAR,D,2025,1,2,1,0,0,0,10,11,29
 2025-09-07,Indianapolis Colts,2947,IND,MIA,D,2025,3,2,1,0,0,0,8,13,30
 2025-09-07,Houston Texans,2520,HOU,LAR,D,2025,3,0,1,0,0,0,14,6,30
-2025-09-07,Green Bay Packers,2563,GB,DET,D,2025,4,1,0,0,0,0,13,10,29
+2025-09-07,Green Bay Packers,2563,GB,DET,D,2025,4,1,0,0,0,0,13,10,30
 2025-09-07,Detroit Lions,2471,DET,GB,D,2025,0,0,0,0,0,0,27,0,30
 2025-09-07,Denver Broncos,4479,DEN,TEN,D,2025,6,0,2,0,0,0,12,14,30
 2025-09-07,Cleveland Browns,2943,CLE,CIN,D,2025,3,0,0,0,0,0,17,4,30
