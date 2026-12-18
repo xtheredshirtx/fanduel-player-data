@@ -1,26 +1,26 @@
-# PGA player data - As of 12/16/2026
+# PGA player data - As of 12/18/2026
 
 Every PGA player game we have, with FanDuel fantasy points, plus season summaries.
 
-**Download:** [`PGA_player_data_as_of_2026-12-16.xlsx`](PGA_player_data_as_of_2026-12-16.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
+**Download:** [`PGA_player_data_as_of_2026-12-18.xlsx`](PGA_player_data_as_of_2026-12-18.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
 first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searchable table.
 
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
 | Summary | PGA: one row per player per season (per-event averages) | 364 |
-| Game Log | PGA: one row per player per event | 12,002 |
+| Game Log | PGA: one row per player per event | 12,398 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| PGA | 2026 | 2026-01-15 | 2026-12-10 | 9,575 | 235 |
+| PGA | 2026 | 2026-01-15 | 2026-12-10 | 9,971 | 235 |
 | PGA | 2025 | 2025-01-02 | 2025-12-11 | 2,427 | 129 |
 
 ## CSV files
-- [`PGA_players_game_log_2025_as_of_2026-12-16.csv`](csv/PGA_players_game_log_2025_as_of_2026-12-16.csv)
-- [`PGA_players_game_log_2026_as_of_2026-12-16.csv`](csv/PGA_players_game_log_2026_as_of_2026-12-16.csv)
-- [`PGA_players_summary_as_of_2026-12-16.csv`](csv/PGA_players_summary_as_of_2026-12-16.csv)
+- [`PGA_players_game_log_2025_as_of_2026-12-18.csv`](csv/PGA_players_game_log_2025_as_of_2026-12-18.csv)
+- [`PGA_players_game_log_2026_as_of_2026-12-18.csv`](csv/PGA_players_game_log_2026_as_of_2026-12-18.csv)
+- [`PGA_players_summary_as_of_2026-12-18.csv`](csv/PGA_players_summary_as_of_2026-12-18.csv)
 
 ## FanDuel scoring used
 | Group | Stat | FD points | Note |
