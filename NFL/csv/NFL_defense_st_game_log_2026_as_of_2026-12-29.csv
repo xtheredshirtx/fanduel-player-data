@@ -1,4 +1,6 @@
 Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return TD,Safeties,Blocked Kicks,Points Allowed,FD Pts,Games Ago
+2026-12-29,New York Giants,4691,NYG,DET,D,2026,3,0,2,0,0,0,17,8,1
+2026-12-29,Detroit Lions,2471,DET,NYG,D,2026,2,0,0,0,0,0,10,6,1
 2026-12-28,Jacksonville Jaguars,2436,JAX,DAL,D,2026,2,2,0,0,0,0,24,6,1
 2026-12-28,Dallas Cowboys,4629,DAL,JAX,D,2026,2,1,0,0,0,0,30,3,1
 2026-12-27,Washington Commanders,2949,WSH,MIN,D,2026,2,1,1,0,0,0,10,10,1
@@ -32,13 +34,13 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-12-22,New England Patriots,1527,NE,KC,D,2026,2,0,0,0,0,0,20,3,2
 2026-12-22,Kansas City Chiefs,4481,KC,NE,D,2026,4,0,1,0,0,0,23,6,2
 2026-12-21,Minnesota Vikings,2707,MIN,DET,D,2026,1,0,0,0,0,0,27,1,2
-2026-12-21,Detroit Lions,2471,DET,MIN,D,2026,7,2,0,2,0,0,24,23,1
+2026-12-21,Detroit Lions,2471,DET,MIN,D,2026,7,2,0,2,0,0,24,23,2
 2026-12-20,Washington Commanders,2949,WSH,ATL,D,2026,2,1,1,1,0,0,22,12,2
 2026-12-20,Tennessee Titans,2946,TEN,IND,D,2026,2,0,1,0,0,0,14,5,2
 2026-12-20,Tampa Bay Buccaneers,2939,TB,NO,D,2026,4,1,0,0,0,0,32,5,2
 2026-12-20,Pittsburgh Steelers,2446,PIT,BAL,D,2026,3,1,0,0,0,0,13,9,2
 2026-12-20,New York Jets,2944,NYJ,ARI,D,2026,2,2,1,0,0,0,14,9,2
-2026-12-20,New York Giants,4691,NYG,CLE,D,2026,2,2,1,0,0,0,13,12,1
+2026-12-20,New York Giants,4691,NYG,CLE,D,2026,2,2,1,0,0,0,13,12,2
 2026-12-20,New Orleans Saints,2948,NO,TB,D,2026,3,2,3,0,0,0,20,14,2
 2026-12-20,Miami Dolphins,2950,MIA,GB,D,2026,2,0,0,0,0,0,28,1,2
 2026-12-20,Los Angeles Rams,2965,LAR,DAL,D,2026,3,0,1,0,0,0,23,5,2
@@ -72,7 +74,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-12-13,San Francisco 49ers,2967,SF,LAR,D,2026,4,2,0,0,0,0,12,12,3
 2026-12-13,Philadelphia Eagles,2501,PHI,IND,D,2026,2,0,1,0,0,0,27,4,3
 2026-12-13,New York Jets,2944,NYJ,DEN,D,2026,3,1,0,0,0,0,24,5,3
-2026-12-13,New York Giants,4691,NYG,SEA,D,2026,2,0,0,0,0,0,38,-2,2
+2026-12-13,New York Giants,4691,NYG,SEA,D,2026,2,0,0,0,0,0,38,-2,3
 2026-12-13,New Orleans Saints,2948,NO,CAR,D,2026,2,0,0,0,0,0,52,-2,3
 2026-12-13,Miami Dolphins,2950,MIA,CHI,D,2026,1,1,0,0,0,0,29,2,3
 2026-12-13,Los Angeles Rams,2965,LAR,SF,D,2026,1,0,0,0,0,0,27,1,3
@@ -81,7 +83,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-12-13,Kansas City Chiefs,4481,KC,CIN,D,2026,1,0,1,0,0,0,30,2,3
 2026-12-13,Indianapolis Colts,2947,IND,PHI,D,2026,4,1,1,0,0,0,0,18,3
 2026-12-13,Houston Texans,2520,HOU,WSH,D,2026,3,0,0,0,0,0,22,3,3
-2026-12-13,Detroit Lions,2471,DET,TEN,D,2026,4,0,0,0,0,0,24,4,2
+2026-12-13,Detroit Lions,2471,DET,TEN,D,2026,4,0,0,0,0,0,24,4,3
 2026-12-13,Denver Broncos,4479,DEN,NYJ,D,2026,1,0,0,0,0,0,22,1,3
 2026-12-13,Cleveland Browns,2943,CLE,ATL,D,2026,1,0,0,0,0,0,13,5,3
 2026-12-13,Cincinnati Bengals,2942,CIN,KC,D,2026,2,2,1,1,0,0,20,15,3
@@ -100,7 +102,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-12-06,Tampa Bay Buccaneers,2939,TB,LAC,D,2026,2,2,0,0,0,0,12,10,4
 2026-12-06,San Francisco 49ers,2967,SF,NYG,D,2026,1,2,0,0,0,0,23,5,4
 2026-12-06,Philadelphia Eagles,2501,PHI,ARI,D,2026,4,1,2,2,0,0,39,18,4
-2026-12-06,New York Giants,4691,NYG,SF,D,2026,3,0,1,0,0,0,33,4,3
+2026-12-06,New York Giants,4691,NYG,SF,D,2026,3,0,1,0,0,0,33,4,4
 2026-12-06,New Orleans Saints,2948,NO,GB,D,2026,2,1,0,0,0,0,33,3,4
 2026-12-06,New England Patriots,1527,NE,BUF,D,2026,0,1,0,0,0,0,24,2,4
 2026-12-06,Minnesota Vikings,2707,MIN,CAR,D,2026,3,0,0,0,0,0,17,4,4
@@ -108,7 +110,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-12-06,Los Angeles Chargers,2486,LAC,TB,D,2026,0,1,1,0,0,0,20,5,4
 2026-12-06,Jacksonville Jaguars,2436,JAX,CHI,D,2026,1,0,0,0,0,0,27,1,4
 2026-12-06,Green Bay Packers,2563,GB,NO,D,2026,4,1,2,0,0,0,20,11,4
-2026-12-06,Detroit Lions,2471,DET,ATL,D,2026,1,2,0,0,0,0,12,9,3
+2026-12-06,Detroit Lions,2471,DET,ATL,D,2026,1,2,0,0,0,0,12,9,4
 2026-12-06,Denver Broncos,4479,DEN,MIA,D,2026,4,0,0,0,0,0,10,8,4
 2026-12-06,Cleveland Browns,2943,CLE,CIN,D,2026,5,1,1,0,0,0,10,13,4
 2026-12-06,Cincinnati Bengals,2942,CIN,CLE,D,2026,2,0,1,0,0,0,27,4,4
@@ -128,7 +130,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-29,Seattle Seahawks,1526,SEA,SF,D,2026,1,1,0,0,0,0,20,4,5
 2026-11-29,San Francisco 49ers,2967,SF,SEA,D,2026,9,2,0,0,0,0,17,14,5
 2026-11-29,New York Jets,2944,NYJ,MIA,D,2026,5,2,0,0,0,0,12,13,4
-2026-11-29,New York Giants,4691,NYG,IND,D,2026,0,1,0,1,0,0,30,7,4
+2026-11-29,New York Giants,4691,NYG,IND,D,2026,0,1,0,1,0,0,30,7,5
 2026-11-29,New Orleans Saints,2948,NO,CIN,D,2026,2,0,0,0,0,0,19,3,5
 2026-11-29,New England Patriots,1527,NE,LAC,D,2026,2,1,2,0,0,0,10,12,5
 2026-11-29,Minnesota Vikings,2707,MIN,ATL,D,2026,3,3,1,2,0,0,14,24,5
@@ -148,7 +150,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-26,Philadelphia Eagles,2501,PHI,DAL,D,2026,3,1,0,1,0,0,38,7,5
 2026-11-26,Los Angeles Rams,2965,LAR,GB,D,2026,1,2,1,0,0,0,13,11,5
 2026-11-26,Green Bay Packers,2563,GB,LAR,D,2026,1,1,0,0,0,0,26,3,5
-2026-11-26,Detroit Lions,2471,DET,CHI,D,2026,4,0,1,0,1,0,39,4,4
+2026-11-26,Detroit Lions,2471,DET,CHI,D,2026,4,0,1,0,1,0,39,4,5
 2026-11-26,Dallas Cowboys,4629,DAL,PHI,D,2026,5,1,0,0,0,0,39,3,4
 2026-11-26,Chicago Bears,2462,CHI,DET,D,2026,0,1,0,0,0,0,35,-2,5
 2026-11-24,Washington Commanders,2949,WSH,CIN,D,2026,3,0,0,0,0,0,20,4,6
@@ -160,14 +162,14 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-22,Pittsburgh Steelers,2446,PIT,PHI,D,2026,3,0,1,0,0,0,19,6,6
 2026-11-22,Philadelphia Eagles,2501,PHI,PIT,D,2026,5,0,0,0,0,0,16,6,6
 2026-11-22,New York Jets,2944,NYJ,LAC,D,2026,6,0,0,0,0,0,24,6,5
-2026-11-22,New York Giants,4691,NYG,JAX,D,2026,3,2,0,0,0,0,18,8,5
+2026-11-22,New York Giants,4691,NYG,JAX,D,2026,3,2,0,0,0,0,18,8,6
 2026-11-22,New Orleans Saints,2948,NO,CHI,D,2026,2,1,1,0,0,0,21,6,6
 2026-11-22,Miami Dolphins,2950,MIA,BUF,D,2026,3,2,0,0,0,0,26,7,6
 2026-11-22,Los Angeles Chargers,2486,LAC,NYJ,D,2026,1,0,0,0,0,0,27,1,6
 2026-11-22,Las Vegas Raiders,2940,LV,DEN,D,2026,1,1,0,0,0,0,38,-1,5
 2026-11-22,Kansas City Chiefs,4481,KC,ARI,D,2026,3,0,0,0,0,0,7,7,6
 2026-11-22,Jacksonville Jaguars,2436,JAX,NYG,D,2026,1,0,1,0,0,0,23,3,6
-2026-11-22,Detroit Lions,2471,DET,TB,D,2026,4,0,0,0,0,0,21,4,5
+2026-11-22,Detroit Lions,2471,DET,TB,D,2026,4,0,0,0,0,0,21,4,6
 2026-11-22,Denver Broncos,4479,DEN,LV,D,2026,5,1,0,2,0,0,24,19,6
 2026-11-22,Dallas Cowboys,4629,DAL,TEN,D,2026,5,0,1,0,0,0,30,6,5
 2026-11-22,Chicago Bears,2462,CHI,NO,D,2026,6,1,1,0,1,0,13,16,6
@@ -196,7 +198,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-15,Indianapolis Colts,2947,IND,MIA,D,2026,3,0,1,1,0,0,22,11,6
 2026-11-15,Houston Texans,2520,HOU,CLE,D,2026,4,1,0,0,0,0,27,6,7
 2026-11-15,Green Bay Packers,2563,GB,MIN,D,2026,3,1,0,0,0,0,30,4,6
-2026-11-15,Detroit Lions,2471,DET,NE,D,2026,5,1,0,0,0,0,10,11,6
+2026-11-15,Detroit Lions,2471,DET,NE,D,2026,5,1,0,0,0,0,10,11,7
 2026-11-15,Dallas Cowboys,4629,DAL,SF,D,2026,5,0,0,0,0,0,46,1,6
 2026-11-15,Cleveland Browns,2943,CLE,HOU,D,2026,1,1,0,0,0,0,24,3,6
 2026-11-15,Carolina Panthers,2945,CAR,NO,D,2026,3,1,1,0,0,0,17,8,7
@@ -204,7 +206,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-15,Atlanta Falcons,2941,ATL,KC,D,2026,1,0,0,0,0,0,35,-3,6
 2026-11-15,Arizona Cardinals,2951,ARI,LAR,D,2026,2,1,0,0,0,0,34,3,6
 2026-11-13,Washington Commanders,2949,WSH,NYG,D,2026,1,1,1,0,0,0,21,5,7
-2026-11-13,New York Giants,4691,NYG,WSH,D,2026,1,2,0,0,0,0,24,5,6
+2026-11-13,New York Giants,4691,NYG,WSH,D,2026,1,2,0,0,0,0,24,5,7
 2026-11-10,Minnesota Vikings,2707,MIN,BUF,D,2026,4,1,0,0,0,0,23,6,8
 2026-11-10,Buffalo Bills,2595,BUF,MIN,D,2026,2,2,1,0,0,0,6,15,8
 2026-11-09,Tampa Bay Buccaneers,2939,TB,CHI,D,2026,1,4,1,0,0,0,27,11,7
@@ -214,7 +216,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-08,San Francisco 49ers,2967,SF,LV,D,2026,0,3,2,2,0,0,17,23,8
 2026-11-08,Philadelphia Eagles,2501,PHI,NYG,D,2026,6,0,1,0,0,0,19,9,7
 2026-11-08,New York Jets,2944,NYJ,KC,D,2026,2,0,2,0,0,0,35,2,7
-2026-11-08,New York Giants,4691,NYG,PHI,D,2026,7,0,1,0,0,0,11,13,7
+2026-11-08,New York Giants,4691,NYG,PHI,D,2026,7,0,1,0,0,0,11,13,8
 2026-11-08,New Orleans Saints,2948,NO,CLE,D,2026,5,0,0,0,0,0,22,5,8
 2026-11-08,New England Patriots,1527,NE,GB,D,2026,3,0,0,0,0,0,45,-1,7
 2026-11-08,Miami Dolphins,2950,MIA,DET,D,2026,3,1,0,0,0,0,19,6,8
@@ -225,7 +227,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-08,Indianapolis Colts,2947,IND,DAL,D,2026,3,0,2,0,0,0,27,7,7
 2026-11-08,Houston Texans,2520,HOU,LAC,D,2026,8,1,1,0,0,0,22,12,8
 2026-11-08,Green Bay Packers,2563,GB,NE,D,2026,4,3,1,0,0,0,27,12,7
-2026-11-08,Detroit Lions,2471,DET,MIA,D,2026,3,1,0,0,0,0,9,9,7
+2026-11-08,Detroit Lions,2471,DET,MIA,D,2026,3,1,0,0,0,0,9,9,8
 2026-11-08,Denver Broncos,4479,DEN,CAR,D,2026,3,1,1,0,0,0,21,7,7
 2026-11-08,Dallas Cowboys,4629,DAL,IND,D,2026,2,1,1,0,0,0,23,6,7
 2026-11-08,Cleveland Browns,2943,CLE,NO,D,2026,5,0,2,0,0,0,23,9,7
@@ -252,7 +254,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-11-01,Kansas City Chiefs,4481,KC,DEN,D,2026,1,0,0,0,0,0,28,0,9
 2026-11-01,Jacksonville Jaguars,2436,JAX,IND,D,2026,4.5,2,1,2,0,0,7,26.5,9
 2026-11-01,Indianapolis Colts,2947,IND,JAX,D,2026,3,0,1,0,0,0,42,1,8
-2026-11-01,Detroit Lions,2471,DET,MIN,D,2026,3,1,0,0,0,0,15,6,8
+2026-11-01,Detroit Lions,2471,DET,MIN,D,2026,3,1,0,0,0,0,15,6,9
 2026-11-01,Denver Broncos,4479,DEN,KC,D,2026,2,0,0,0,0,0,24,2,8
 2026-11-01,Dallas Cowboys,4629,DAL,ARI,D,2026,5,1,1,0,0,0,33,8,8
 2026-11-01,Cleveland Browns,2943,CLE,PIT,D,2026,1,1,0,0,0,0,27,3,8
@@ -272,7 +274,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-25,San Francisco 49ers,2967,SF,ATL,D,2026,0,0,0,0,0,0,29,-1,9
 2026-10-25,Pittsburgh Steelers,2446,PIT,NO,D,2026,2,1,0,0,0,0,10,8,9
 2026-10-25,New York Jets,2944,NYJ,MIA,D,2026,2,0,0,0,0,0,28,1,9
-2026-10-25,New York Giants,4691,NYG,HOU,D,2026,1,0,0,0,0,0,21,1,8
+2026-10-25,New York Giants,4691,NYG,HOU,D,2026,1,0,0,0,0,0,21,1,9
 2026-10-25,New Orleans Saints,2948,NO,PIT,D,2026,3,0,0,0,0,0,16,4,9
 2026-10-25,Minnesota Vikings,2707,MIN,IND,D,2026,4,1,0,0,0,0,10,10,10
 2026-10-25,Miami Dolphins,2950,MIA,NYJ,D,2026,2,1,0,0,0,0,25,4,10
@@ -281,7 +283,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-25,Indianapolis Colts,2947,IND,MIN,D,2026,3,0,0,0,0,0,16,4,9
 2026-10-25,Houston Texans,2520,HOU,NYG,D,2026,3,0,0,0,0,0,27,3,9
 2026-10-25,Green Bay Packers,2563,GB,DET,D,2026,1,0,2,0,0,0,20,6,9
-2026-10-25,Detroit Lions,2471,DET,GB,D,2026,1,1,0,0,0,0,17,4,9
+2026-10-25,Detroit Lions,2471,DET,GB,D,2026,1,1,0,0,0,0,17,4,10
 2026-10-25,Denver Broncos,4479,DEN,ARI,D,2026,3,0,0,0,0,0,16,4,9
 2026-10-25,Cleveland Browns,2943,CLE,TEN,D,2026,1,1,1,0,0,0,24,5,9
 2026-10-25,Cincinnati Bengals,2942,CIN,BAL,D,2026,4,1,0,0,0,0,13,10,10
@@ -300,7 +302,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-18,Pittsburgh Steelers,2446,PIT,TB,D,2026,5,2,0,0,0,0,19,10,10
 2026-10-18,Philadelphia Eagles,2501,PHI,CAR,D,2026,2,0,0,0,0,0,25,2,10
 2026-10-18,New York Jets,2944,NYJ,NE,D,2026,0,0,2,0,0,0,26,4,10
-2026-10-18,New York Giants,4691,NYG,NO,D,2026,0,0,1,0,0,0,34,1,9
+2026-10-18,New York Giants,4691,NYG,NO,D,2026,0,0,1,0,0,0,34,1,10
 2026-10-18,New Orleans Saints,2948,NO,NYG,D,2026,5,3,1,0,0,0,27,13,10
 2026-10-18,New England Patriots,1527,NE,NYJ,D,2026,3,1,0,0,0,0,19,6,10
 2026-10-18,Los Angeles Rams,2965,LAR,ARI,D,2026,0,1,0,0,0,0,18,3,10
@@ -330,7 +332,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-11,Pittsburgh Steelers,2446,PIT,IND,D,2026,1,0,0,0,0,0,22,1,11
 2026-10-11,Philadelphia Eagles,2501,PHI,JAX,D,2026,2,1,0,0,0,0,19,5,11
 2026-10-11,New York Jets,2944,NYJ,CLE,D,2026,8,0,2,0,0,0,12,16,11
-2026-10-11,New York Giants,4691,NYG,WSH,D,2026,5,0,0,0,0,0,27,5,10
+2026-10-11,New York Giants,4691,NYG,WSH,D,2026,5,0,0,0,0,0,27,5,11
 2026-10-11,New Orleans Saints,2948,NO,MIN,D,2026,2,0,2,1,0,0,23,12,11
 2026-10-11,New England Patriots,1527,NE,LV,D,2026,3,0,1,0,0,0,17,6,11
 2026-10-11,Minnesota Vikings,2707,MIN,NO,D,2026,1,2,1,0,0,0,13,11,11
@@ -341,7 +343,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-11,Indianapolis Colts,2947,IND,PIT,D,2026,1,0,0,0,0,0,34,0,11
 2026-10-11,Houston Texans,2520,HOU,TEN,D,2026,4,1,1,0,0,0,3,15,11
 2026-10-11,Green Bay Packers,2563,GB,CHI,D,2026,4,3,2,0,0,0,7,18,11
-2026-10-11,Detroit Lions,2471,DET,ARI,D,2026,5,1,0,0,0,0,21,7,10
+2026-10-11,Detroit Lions,2471,DET,ARI,D,2026,5,1,0,0,0,0,21,7,11
 2026-10-11,Denver Broncos,4479,DEN,LAC,D,2026,5,1,2,0,0,0,17,12,11
 2026-10-11,Cleveland Browns,2943,CLE,NYJ,D,2026,4,0,2,0,0,0,17,9,11
 2026-10-11,Cincinnati Bengals,2942,CIN,MIA,D,2026,3,2,1,0,0,0,24,9,11
@@ -351,7 +353,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-09,Dallas Cowboys,4629,DAL,TB,D,2026,1,0,0,0,0,0,24,1,11
 2026-10-06,New Orleans Saints,2948,NO,ATL,D,2026,1,0,0,0,0,0,45,-3,12
 2026-10-06,Atlanta Falcons,2941,ATL,NO,D,2026,2,0,1,0,0,0,24,4,12
-2026-10-05,Detroit Lions,2471,DET,CAR,D,2026,3,0,0,0,0,0,32,2,11
+2026-10-05,Detroit Lions,2471,DET,CAR,D,2026,3,0,0,0,0,0,32,2,12
 2026-10-05,Carolina Panthers,2945,CAR,DET,D,2026,1,0,0,0,0,0,26,1,12
 2026-10-04,Washington Commanders,2949,WSH,IND,D,2026,2,1,1,0,0,0,30,5,12
 2026-10-04,Tennessee Titans,2946,TEN,BAL,D,2026,2,0,0,0,0,0,24,2,12
@@ -360,7 +362,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-10-04,San Francisco 49ers,2967,SF,DEN,D,2026,0,0,1,0,0,0,14,3,12
 2026-10-04,Philadelphia Eagles,2501,PHI,LAR,D,2026,1,2,0,0,0,0,24,5,12
 2026-10-04,New York Jets,2944,NYJ,CHI,D,2026,1,1,1,0,0,0,23,5,12
-2026-10-04,New York Giants,4691,NYG,ARI,D,2026,2,3,0,2,0,0,24,20,11
+2026-10-04,New York Giants,4691,NYG,ARI,D,2026,2,3,0,2,0,0,24,20,12
 2026-10-04,New England Patriots,1527,NE,BUF,D,2026,1,1,1,0,0,0,26,5,12
 2026-10-04,Minnesota Vikings,2707,MIN,MIA,D,2026,2,0,1,0,0,0,10,8,12
 2026-10-04,Miami Dolphins,2950,MIA,MIN,D,2026,4,0,0,0,0,0,15,5,12
@@ -392,7 +394,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-09-27,San Francisco 49ers,2967,SF,ARI,D,2026,2,0,0,0,0,0,30,1,13
 2026-09-27,Pittsburgh Steelers,2446,PIT,CIN,D,2026,1,0,2,0,0,0,27,5,13
 2026-09-27,New York Jets,2944,NYJ,DET,D,2026,2,0,0,0,0,0,31,1,13
-2026-09-27,New York Giants,4691,NYG,TEN,D,2026,0,1,1,0,0,0,7,8,12
+2026-09-27,New York Giants,4691,NYG,TEN,D,2026,0,1,1,0,0,0,7,8,13
 2026-09-27,New Orleans Saints,2948,NO,LV,D,2026,3,0,1,0,0,0,35,1,13
 2026-09-27,New England Patriots,1527,NE,JAX,D,2026,1,1,0,0,0,0,35,-1,13
 2026-09-27,Minnesota Vikings,2707,MIN,TB,D,2026,6,2,0,1,0,0,16,17,13
@@ -403,7 +405,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-09-27,Jacksonville Jaguars,2436,JAX,NE,D,2026,2,2,1,0,0,0,6,15,13
 2026-09-27,Indianapolis Colts,2947,IND,HOU,D,2026,3,0,0,0,0,0,17,4,13
 2026-09-27,Houston Texans,2520,HOU,IND,D,2026,4,1,2,0,0,0,19,11,13
-2026-09-27,Detroit Lions,2471,DET,NYJ,D,2026,5,0,1,0,0,0,24,7,12
+2026-09-27,Detroit Lions,2471,DET,NYJ,D,2026,5,0,1,0,0,0,24,7,13
 2026-09-27,Dallas Cowboys,4629,DAL,BAL,D,2026,0,0,0,0,0,0,34,-1,13
 2026-09-27,Cleveland Browns,2943,CLE,CAR,D,2026,3,1,0,0,0,0,18,6,13
 2026-09-27,Cincinnati Bengals,2942,CIN,PIT,D,2026,2,1,0,0,0,0,30,3,13
@@ -413,7 +415,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-09-27,Arizona Cardinals,2951,ARI,SF,D,2026,0,0,1,0,0,0,36,-2,13
 2026-09-25,Green Bay Packers,2563,GB,ATL,D,2026,0,1,0,0,0,0,35,-2,13
 2026-09-25,Atlanta Falcons,2941,ATL,GB,D,2026,1,1,0,0,0,0,14,4,13
-2026-09-22,New York Giants,4691,NYG,LAR,D,2026,1,1,1,0,0,0,28,4,13
+2026-09-22,New York Giants,4691,NYG,LAR,D,2026,1,1,1,0,0,0,28,4,14
 2026-09-22,Los Angeles Rams,2965,LAR,NYG,D,2026,2,1,0,0,0,0,6,11,14
 2026-09-21,Kansas City Chiefs,4481,KC,IND,D,2026,0,1,0,0,0,0,30,1,14
 2026-09-21,Indianapolis Colts,2947,IND,KC,D,2026,2,0,0,0,0,0,33,1,14
@@ -443,11 +445,11 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-09-20,Baltimore Ravens,2541,BAL,NO,D,2026,3,0,0,0,0,0,24,3,14
 2026-09-20,Atlanta Falcons,2941,ATL,CAR,D,2026,2,0,0,0,0,0,34,1,14
 2026-09-20,Arizona Cardinals,2951,ARI,SEA,D,2026,1,0,1,0,0,0,31,2,14
-2026-09-18,Detroit Lions,2471,DET,BUF,D,2026,2,0,0,0,0,0,41,-2,13
+2026-09-18,Detroit Lions,2471,DET,BUF,D,2026,2,0,0,0,0,0,41,-2,14
 2026-09-18,Buffalo Bills,2595,BUF,DET,D,2026,4,0,0,0,0,0,31,3,14
 2026-09-15,Kansas City Chiefs,4481,KC,DEN,D,2026,3,1,1,0,0,0,10,11,15
 2026-09-15,Denver Broncos,4479,DEN,KC,D,2026,2,1,0,0,0,0,31,3,15
-2026-09-14,New York Giants,4691,NYG,DAL,D,2026,0,1,0,0,0,0,20,3,14
+2026-09-14,New York Giants,4691,NYG,DAL,D,2026,0,1,0,0,0,0,20,3,15
 2026-09-14,Dallas Cowboys,4629,DAL,NYG,D,2026,2,0,1,0,0,0,28,3,15
 2026-09-13,Washington Commanders,2949,WSH,PHI,D,2026,3,0,0,0,0,0,24,3,15
 2026-09-13,Tennessee Titans,2946,TEN,NYJ,D,2026,0,0,0,0,0,0,23,0,15
@@ -464,7 +466,7 @@ Date,Player,ID,Team,Opp,Pos,Season,Sacks,Interceptions,Fumble Recoveries,Return 
 2026-09-13,Indianapolis Colts,2947,IND,BAL,D,2026,2,0,1,0,0,0,41,0,15
 2026-09-13,Houston Texans,2520,HOU,BUF,D,2026,2,0,0,0,0,0,36,-2,15
 2026-09-13,Green Bay Packers,2563,GB,MIN,D,2026,3,1,0,0,0,0,39,1,15
-2026-09-13,Detroit Lions,2471,DET,NO,D,2026,5,2,1,0,0,0,30,10,14
+2026-09-13,Detroit Lions,2471,DET,NO,D,2026,5,2,1,0,0,0,30,10,15
 2026-09-13,Cleveland Browns,2943,CLE,JAX,D,2026,1,0,0,0,0,0,34,0,15
 2026-09-13,Cincinnati Bengals,2942,CIN,TB,D,2026,4,0,4,1,0,0,27,18,15
 2026-09-13,Chicago Bears,2462,CHI,CAR,D,2026,2,1,2,0,0,0,37,4,15
