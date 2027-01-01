@@ -1,8 +1,8 @@
-# NASCAR player data - As of 12/31/2026
+# NASCAR player data - As of 1/1/2027
 
 Every NASCAR player game we have, with FanDuel fantasy points, plus season summaries.
 
-**Download:** [`NASCAR_player_data_as_of_2026-12-31.xlsx`](NASCAR_player_data_as_of_2026-12-31.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
+**Download:** [`NASCAR_player_data_as_of_2027-01-01.xlsx`](NASCAR_player_data_as_of_2027-01-01.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
 first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searchable table.
 
 ## Tabs
@@ -20,11 +20,11 @@ first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searc
 | NASCAR | 2023 | 2023-02-19 | 2023-11-05 | 1,000 | 38 |
 
 ## CSV files
-- [`NASCAR_players_game_log_2023_as_of_2026-12-31.csv`](csv/NASCAR_players_game_log_2023_as_of_2026-12-31.csv)
-- [`NASCAR_players_game_log_2024_as_of_2026-12-31.csv`](csv/NASCAR_players_game_log_2024_as_of_2026-12-31.csv)
-- [`NASCAR_players_game_log_2025_as_of_2026-12-31.csv`](csv/NASCAR_players_game_log_2025_as_of_2026-12-31.csv)
-- [`NASCAR_players_game_log_2026_as_of_2026-12-31.csv`](csv/NASCAR_players_game_log_2026_as_of_2026-12-31.csv)
-- [`NASCAR_players_summary_as_of_2026-12-31.csv`](csv/NASCAR_players_summary_as_of_2026-12-31.csv)
+- [`NASCAR_players_game_log_2023_as_of_2027-01-01.csv`](csv/NASCAR_players_game_log_2023_as_of_2027-01-01.csv)
+- [`NASCAR_players_game_log_2024_as_of_2027-01-01.csv`](csv/NASCAR_players_game_log_2024_as_of_2027-01-01.csv)
+- [`NASCAR_players_game_log_2025_as_of_2027-01-01.csv`](csv/NASCAR_players_game_log_2025_as_of_2027-01-01.csv)
+- [`NASCAR_players_game_log_2026_as_of_2027-01-01.csv`](csv/NASCAR_players_game_log_2026_as_of_2027-01-01.csv)
+- [`NASCAR_players_summary_as_of_2027-01-01.csv`](csv/NASCAR_players_summary_as_of_2027-01-01.csv)
 
 ## FanDuel scoring used
 | Group | Stat | FD points | Note |
