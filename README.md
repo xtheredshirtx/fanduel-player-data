@@ -1,7 +1,7 @@
-# FanDuel Player Data - As of 1/1/2027
+# FanDuel Player Data - As of 1/2/2027
 
 ## What this is
-A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 303,560 player-games so
+A free spreadsheet of **every player game** we track across **NBA, NHL, NFL, MLB, WNBA, PGA and NASCAR** - 303,878 player-games so
 far - with the **FanDuel fantasy points** each player scored in each game, plus season summaries (points per game, last 5 and last 2
 games, best and worst game, and every stat FanDuel scores).
 
@@ -14,7 +14,7 @@ its newest games within a day. The date in every file name and title ("As of ...
 in this repository's commit history.
 
 ## How to use it
-* **Everything in one file:** [`ALL_SPORTS_player_data_as_of_2027-01-01.xlsx`](ALL_SPORTS_player_data_as_of_2027-01-01.xlsx) - open the **Cover**
+* **Everything in one file:** [`ALL_SPORTS_player_data_as_of_2027-01-02.xlsx`](ALL_SPORTS_player_data_as_of_2027-01-02.xlsx) - open the **Cover**
   tab first: it lists every tab, explains every column, shows the FanDuel scoring table for each sport, and says how to filter.
 * **One sport only:** open its folder below. Each has its own workbook (same Cover page) and CSV files, which GitHub shows as a searchable
   table right in the browser.
@@ -25,27 +25,27 @@ in this repository's commit history.
 
 | Sport | Players | Player-games | Workbook |
 |---|---|---|---|
-| [NBA](NBA/) | 756 | 67,579 | [NBA_player_data_as_of_2027-01-01.xlsx](NBA/NBA_player_data_as_of_2027-01-01.xlsx) |
-| [NHL](NHL/) | 927 | 73,929 | [NHL_player_data_as_of_2027-01-01.xlsx](NHL/NHL_player_data_as_of_2027-01-01.xlsx) |
-| [NFL](NFL/) | 723 | 10,946 | [NFL_player_data_as_of_2027-01-01.xlsx](NFL/NFL_player_data_as_of_2027-01-01.xlsx) |
-| [MLB](MLB/) | 1,589 | 121,517 | [MLB_player_data_as_of_2027-01-01.xlsx](MLB/MLB_player_data_as_of_2027-01-01.xlsx) |
-| [WNBA](WNBA/) | 220 | 11,410 | [WNBA_player_data_as_of_2027-01-01.xlsx](WNBA/WNBA_player_data_as_of_2027-01-01.xlsx) |
-| [PGA](PGA/) | 235 | 13,374 | [PGA_player_data_as_of_2027-01-01.xlsx](PGA/PGA_player_data_as_of_2027-01-01.xlsx) |
-| [NASCAR](NASCAR/) | 44 | 4,805 | [NASCAR_player_data_as_of_2027-01-01.xlsx](NASCAR/NASCAR_player_data_as_of_2027-01-01.xlsx) |
+| [NBA](NBA/) | 757 | 67,713 | [NBA_player_data_as_of_2027-01-02.xlsx](NBA/NBA_player_data_as_of_2027-01-02.xlsx) |
+| [NHL](NHL/) | 927 | 74,112 | [NHL_player_data_as_of_2027-01-02.xlsx](NHL/NHL_player_data_as_of_2027-01-02.xlsx) |
+| [NFL](NFL/) | 724 | 10,947 | [NFL_player_data_as_of_2027-01-02.xlsx](NFL/NFL_player_data_as_of_2027-01-02.xlsx) |
+| [MLB](MLB/) | 1,589 | 121,517 | [MLB_player_data_as_of_2027-01-02.xlsx](MLB/MLB_player_data_as_of_2027-01-02.xlsx) |
+| [WNBA](WNBA/) | 220 | 11,410 | [WNBA_player_data_as_of_2027-01-02.xlsx](WNBA/WNBA_player_data_as_of_2027-01-02.xlsx) |
+| [PGA](PGA/) | 235 | 13,374 | [PGA_player_data_as_of_2027-01-02.xlsx](PGA/PGA_player_data_as_of_2027-01-02.xlsx) |
+| [NASCAR](NASCAR/) | 44 | 4,805 | [NASCAR_player_data_as_of_2027-01-02.xlsx](NASCAR/NASCAR_player_data_as_of_2027-01-02.xlsx) |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NBA | 2026-27 | 2026-10-20 | 2026-12-31 | 11,115 | 508 |
+| NBA | 2026-27 | 2026-10-20 | 2027-01-01 | 11,249 | 510 |
 | NBA | 2025-26 | 2025-10-21 | 2026-06-13 | 28,465 | 582 |
 | NBA | 2024-25 | 2024-10-22 | 2025-06-22 | 27,999 | 569 |
-| NHL Skaters | 2026-27 | 2026-09-29 | 2026-12-31 | 22,908 | 790 |
+| NHL Skaters | 2026-27 | 2026-09-29 | 2027-01-01 | 23,081 | 790 |
 | NHL Skaters | 2025-26 | 2025-10-07 | 2026-06-15 | 46,728 | 774 |
 | NHL Skaters | 2024-25 | 2024-10-15 | 2025-06-18 | 168 | 12 |
-| NHL Goalies | 2026-27 | 2026-09-29 | 2026-12-31 | 1,366 | 81 |
+| NHL Goalies | 2026-27 | 2026-09-29 | 2027-01-01 | 1,376 | 81 |
 | NHL Goalies | 2025-26 | 2025-10-07 | 2026-06-15 | 2,749 | 81 |
 | NHL Goalies | 2024-25 | 2024-10-05 | 2025-01-20 | 10 | 2 |
-| NFL Offense | 2026 | 2026-09-10 | 2027-01-01 | 4,324 | 564 |
+| NFL Offense | 2026 | 2026-09-10 | 2027-01-01 | 4,325 | 565 |
 | NFL Offense | 2025 | 2025-09-05 | 2026-01-05 | 4,761 | 530 |
 | NFL Defense-ST | 2026 | 2026-09-10 | 2027-01-01 | 482 | 32 |
 | NFL Defense-ST | 2025 | 2025-09-05 | 2026-01-05 | 544 | 32 |

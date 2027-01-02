@@ -1,28 +1,28 @@
-# NBA player data - As of 1/1/2027
+# NBA player data - As of 1/2/2027
 
 Every NBA player game we have, with FanDuel fantasy points, plus season summaries.
 
-**Download:** [`NBA_player_data_as_of_2027-01-01.xlsx`](NBA_player_data_as_of_2027-01-01.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
+**Download:** [`NBA_player_data_as_of_2027-01-02.xlsx`](NBA_player_data_as_of_2027-01-02.xlsx) (Excel, Google Sheets, LibreOffice, Numbers) - the
 first tab explains everything. Or open a CSV below; GitHub shows CSVs as a searchable table.
 
 ## Tabs
 | Tab | What it shows | Rows |
 |---|---|---|
-| Summary | NBA: one row per player per season (per-game averages) | 1,659 |
-| Game Log | NBA: one row per player per game | 67,579 |
+| Summary | NBA: one row per player per season (per-game averages) | 1,661 |
+| Game Log | NBA: one row per player per game | 67,713 |
 
 ## Coverage
 | Group | Season | First game | Last game | Player-games | Players |
 |---|---|---|---|---|---|
-| NBA | 2026-27 | 2026-10-20 | 2026-12-31 | 11,115 | 508 |
+| NBA | 2026-27 | 2026-10-20 | 2027-01-01 | 11,249 | 510 |
 | NBA | 2025-26 | 2025-10-21 | 2026-06-13 | 28,465 | 582 |
 | NBA | 2024-25 | 2024-10-22 | 2025-06-22 | 27,999 | 569 |
 
 ## CSV files
-- [`NBA_players_game_log_2024-25_as_of_2027-01-01.csv`](csv/NBA_players_game_log_2024-25_as_of_2027-01-01.csv)
-- [`NBA_players_game_log_2025-26_as_of_2027-01-01.csv`](csv/NBA_players_game_log_2025-26_as_of_2027-01-01.csv)
-- [`NBA_players_game_log_2026-27_as_of_2027-01-01.csv`](csv/NBA_players_game_log_2026-27_as_of_2027-01-01.csv)
-- [`NBA_players_summary_as_of_2027-01-01.csv`](csv/NBA_players_summary_as_of_2027-01-01.csv)
+- [`NBA_players_game_log_2024-25_as_of_2027-01-02.csv`](csv/NBA_players_game_log_2024-25_as_of_2027-01-02.csv)
+- [`NBA_players_game_log_2025-26_as_of_2027-01-02.csv`](csv/NBA_players_game_log_2025-26_as_of_2027-01-02.csv)
+- [`NBA_players_game_log_2026-27_as_of_2027-01-02.csv`](csv/NBA_players_game_log_2026-27_as_of_2027-01-02.csv)
+- [`NBA_players_summary_as_of_2027-01-02.csv`](csv/NBA_players_summary_as_of_2027-01-02.csv)
 
 ## FanDuel scoring used
 | Group | Stat | FD points | Note |
